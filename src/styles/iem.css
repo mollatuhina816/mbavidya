@@ -1,0 +1,527 @@
+/* Scoped IEM Landing Page Styles (Converted from iem.css for /iem route) */
+.iem-landing-page {
+  --floating-orb: rgba(59, 130, 246, 0.15);
+  --morphing-shape: rgba(139, 92, 246, 0.12);
+  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #0f172a;
+  color: #ffffff;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.iem-landing-page .iem-shadow-glass {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+}
+
+.iem-landing-page .iem-shadow-glow {
+  box-shadow: 0 0 40px rgba(59, 130, 246, 0.25);
+}
+
+/* ===== Floating Orbs & Morphing Shapes ===== */
+.iem-landing-page .floating-orb {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--floating-orb);
+  backdrop-filter: blur(3px);
+  animation: iemFloatBounce 12s ease-in-out infinite;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+.iem-landing-page .orb1 { width: 120px; height: 120px; top: 10%; left: 8%; animation-delay: 0s; }
+.iem-landing-page .orb2 { width: 180px; height: 180px; top: 20%; right: 10%; animation-delay: 2s; }
+.iem-landing-page .orb3 { width: 90px; height: 90px; top: 45%; left: 12%; animation-delay: 4s; }
+.iem-landing-page .orb4 { width: 150px; height: 150px; bottom: 18%; right: 15%; animation-delay: 6s; }
+.iem-landing-page .orb5 { width: 80px; height: 80px; bottom: 30%; left: 25%; animation-delay: 8s; }
+.iem-landing-page .orb6 { width: 130px; height: 130px; top: 60%; right: 8%; animation-delay: 10s; }
+
+.iem-landing-page .morphing-shape {
+  position: absolute;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  opacity: 0.4;
+  animation: iemMorphDrift 18s ease-in-out infinite;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+}
+
+.iem-landing-page .shape1 {
+  width: 280px; height: 280px; top: 8%; left: 42%;
+  background: linear-gradient(135deg, #3b82f6, #10b981);
+  animation-delay: 0s;
+}
+.iem-landing-page .shape2 {
+  width: 200px; height: 200px; bottom: 12%; left: 20%;
+  background: linear-gradient(135deg, #10b981, #8b5cf6);
+  animation-delay: 6s;
+}
+.iem-landing-page .shape3 {
+  width: 240px; height: 240px; top: 28%; right: 20%;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  animation-delay: 12s;
+}
+
+@keyframes iemFloatBounce {
+  0%, 100% { transform: translateY(0) translateX(0) scale(1); opacity: 0.6; }
+  25% { transform: translateY(-30px) translateX(15px) scale(1.05); opacity: 0.8; }
+  50% { transform: translateY(-45px) translateX(-10px) scale(0.95); opacity: 1; }
+  75% { transform: translateY(-20px) translateX(20px) scale(1.02); opacity: 0.9; }
+}
+
+@keyframes iemMorphDrift {
+  0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; transform: translateY(0) rotate(0deg); }
+  25% { border-radius: 50% 50% 80% 20% / 25% 75% 25% 75%; transform: translateY(-40px) rotate(90deg); }
+  50% { border-radius: 80% 20% 50% 50% / 75% 25% 75% 25%; transform: translateY(-60px) rotate(180deg); }
+  75% { border-radius: 20% 80% 30% 70% / 50% 50% 80% 20%; transform: translateY(-30px) rotate(270deg); }
+}
+
+/* ===== Glass & Placement Cards ===== */
+.iem-landing-page .glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.iem-landing-page .placement-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transform: translateY(0);
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .placement-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Button Pulse ===== */
+.iem-landing-page .btn-pulse {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .btn-pulse::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease, height 0.6s ease;
+}
+
+.iem-landing-page .btn-pulse:hover::before {
+  width: 320px;
+  height: 320px;
+}
+
+.iem-landing-page .btn-pulse:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.iem-landing-page .form-input {
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .form-input:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+}
+
+/* ===== Specializations ===== */
+.iem-landing-page .specialization-gradient {
+  background: linear-gradient(135deg, #10b981 0%, #3b82f6 50%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.iem-landing-page .specialization-card {
+  border-radius: 24px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  overflow: hidden;
+}
+
+.iem-landing-page .specialization-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.iem-landing-page .img-container {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 16/10;
+  position: relative;
+}
+
+.iem-landing-page .img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .specialization-card:hover .img-container img {
+  transform: scale(1.08);
+}
+
+.iem-landing-page .gradient-accent {
+  position: relative;
+}
+
+.iem-landing-page .gradient-accent::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 4px;
+  width: 0%;
+  background: linear-gradient(90deg, #10b981, #3b82f6, #8b5cf6);
+  border-radius: 4px 4px 0 0;
+  transition: width 0.6s ease;
+}
+
+.iem-landing-page .specialization-card:hover .gradient-accent::before {
+  width: 100%;
+}
+
+.iem-landing-page .check-icon {
+  color: #10b981;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.iem-landing-page .cta-btn {
+  background: linear-gradient(135deg, #10b981, #3b82f6);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(16, 185, 129, 0.25);
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.iem-landing-page .cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(16, 185, 129, 0.35);
+  background: linear-gradient(135deg, #059669, #1d4ed8);
+}
+
+/* ===== Recruiters Marquee ===== */
+.iem-landing-page .recruiter-marquee {
+  position: relative;
+  overflow: hidden;
+  padding: 24px 12px;
+  background: #ffffff;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 80px, #000 calc(100% - 80px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 80px, #000 calc(100% - 80px), transparent 100%);
+}
+
+.iem-landing-page .recruiter-track {
+  display: flex;
+  width: max-content;
+  animation: iemRecruiterScroll 35s linear infinite;
+}
+
+.iem-landing-page .recruiter-marquee:hover .recruiter-track {
+  animation-play-state: paused;
+}
+
+.iem-landing-page .recruiter-group {
+  display: flex;
+  gap: 36px;
+  padding: 8px 16px;
+}
+
+.iem-landing-page .recruiter-item {
+  flex: 0 0 auto;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 20px 28px;
+  min-width: 200px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.iem-landing-page .recruiter-item:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  border-color: #10b981;
+}
+
+.iem-landing-page .recruiter-item img {
+  max-height: 100px;
+  max-width: 140px;
+  object-fit: contain;
+}
+
+@keyframes iemRecruiterScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ===== Achievements Marquee ===== */
+.iem-landing-page .achievements-marquee {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 12px;
+  background: #ffffff;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 80px, #000 calc(100% - 80px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 80px, #000 calc(100% - 80px), transparent 100%);
+}
+
+.iem-landing-page .achievements-track {
+  display: flex;
+  width: max-content;
+  animation: iemAchievementsScroll 40s linear infinite;
+}
+
+.iem-landing-page .achievements-marquee:hover .achievements-track {
+  animation-play-state: paused;
+}
+
+.iem-landing-page .achievements-group {
+  display: flex;
+  gap: 32px;
+  padding: 10px 18px;
+}
+
+.iem-landing-page .achievement-card {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  border: 2px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 24px 32px;
+  min-width: 360px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .achievement-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  border-color: #3b82f6;
+}
+
+.iem-landing-page .achievement-icon {
+  font-size: 2.75rem;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.iem-landing-page .achievement-title {
+  font-size: 1.1rem;
+  line-height: 1.25;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.iem-landing-page .achievement-sub {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.iem-landing-page .achievement-year {
+  font-size: 0.9rem;
+  color: #2563eb;
+  margin-top: 6px;
+  font-weight: 700;
+}
+
+@keyframes iemAchievementsScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ===== Campus Gallery ===== */
+.iem-landing-page .campus-gallery {
+  column-count: 3;
+  column-gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .iem-landing-page .campus-gallery { column-count: 2; }
+}
+
+@media (max-width: 640px) {
+  .iem-landing-page .campus-gallery { column-count: 1; }
+  .iem-landing-page .floating-orb,
+  .iem-landing-page .morphing-shape { display: none; }
+
+  .iem-landing-page .recruiter-marquee,
+  .iem-landing-page .achievements-marquee {
+    padding: 16px 6px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+  }
+
+  .iem-landing-page .recruiter-group { gap: 16px; padding: 6px 8px; }
+  .iem-landing-page .recruiter-item {
+    min-width: 145px;
+    height: 105px;
+    padding: 12px 16px;
+    border-radius: 16px;
+  }
+  .iem-landing-page .recruiter-item img {
+    max-height: 70px;
+    max-width: 110px;
+  }
+
+  .iem-landing-page .achievements-group { gap: 16px; padding: 6px 10px; }
+  .iem-landing-page .achievement-card {
+    min-width: 260px;
+    padding: 16px 18px;
+    gap: 14px;
+    border-radius: 18px;
+  }
+  .iem-landing-page .achievement-icon { font-size: 2rem; }
+  .iem-landing-page .achievement-title { font-size: 0.95rem; }
+  .iem-landing-page .achievement-sub { font-size: 0.8rem; }
+  .iem-landing-page .testimonial-content::after { display: none; }
+}
+
+/* Keep gallery captions visible on touch devices where hover isn't available */
+@media (hover: none) {
+  .iem-landing-page .gallery-item figcaption {
+    transform: translateY(0);
+    opacity: 1;
+    padding: 12px 14px;
+    font-size: 0.85rem;
+  }
+}
+
+.iem-landing-page .gallery-item {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 1.5rem;
+  break-inside: avoid;
+  position: relative;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.iem-landing-page .gallery-item.wide figure { aspect-ratio: 16/9; }
+
+.iem-landing-page .gallery-item figure {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  border: 2px solid #f1f5f9;
+  background: #ffffff;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  margin: 0;
+}
+
+.iem-landing-page .gallery-item:hover figure {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+  border-color: #10b981;
+}
+
+.iem-landing-page .gallery-item img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+.iem-landing-page .gallery-item figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16px 20px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
+  color: #ffffff;
+  transform: translateY(12px);
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .gallery-item:hover figcaption {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* ===== News & Testimonials ===== */
+.iem-landing-page .news-card {
+  border: 2px solid #e5e7eb;
+  border-bottom-width: 6px;
+  border-right-width: 6px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iem-landing-page .news-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  border-color: #10b981;
+}
+
+.iem-landing-page .testimonial-content {
+  position: relative;
+}
+
+.iem-landing-page .testimonial-content::after {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 32px;
+  width: 0;
+  height: 0;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-right: 14px solid white;
+}
+
+.iem-landing-page .testimonial-badge {
+  background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+  color: white;
+  border-radius: 10px;
+  padding: 6px 14px;
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+/* ===== FAQ ===== */
+.iem-landing-page .faq-card[open] .faq-icon {
+  transform: rotate(45deg);
+  background: rgba(16, 185, 129, 0.25);
+  color: #10b981;
+}
+
+.iem-landing-page .faq-card summary::-webkit-details-marker {
+  display: none;
+}

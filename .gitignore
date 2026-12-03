@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Database & secrets (never commit live DB or passwords)
+server/data/
+.env
+ecosystem.config.cjs
+
+# Local scraping / data prep utilities
+__pycache__/
+*.py
+colleges_mbabhorti.html
+mbavidya_channel.html
+mbabhorti_colleges.json
+mbabhorti_colleges_data.js
+mbavidya_channel_videos.json
+mbavidya_shorts.json
+mbavidya_youtube_videos.json
+video_check_results.json
+yt_initial_data.json
