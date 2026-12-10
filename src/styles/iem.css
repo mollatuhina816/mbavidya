@@ -2,11 +2,18 @@
 .iem-landing-page {
   --floating-orb: rgba(59, 130, 246, 0.15);
   --morphing-shape: rgba(139, 92, 246, 0.12);
-  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background-color: #0f172a;
   color: #ffffff;
   overflow-x: hidden;
   width: 100%;
+}
+
+.iem-landing-page h1,
+.iem-landing-page h2,
+.iem-landing-page h3,
+.iem-landing-page h4 {
+  font-family: 'Manrope', 'Inter', system-ui, sans-serif;
 }
 
 .iem-landing-page .iem-shadow-glass {

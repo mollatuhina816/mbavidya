@@ -256,6 +256,7 @@ export const globalMbaCountries = [
   {
     country: "United States",
     code: "USA",
+    flagUrl: "/assets/flags/usa.svg",
     topUniversities: "Harvard, Wharton, Stanford, Columbia, Kellogg",
     duration: "2 Years / STEM MBA",
     avgSalary: "$175,000 / Year",
@@ -265,6 +266,7 @@ export const globalMbaCountries = [
   {
     country: "United Kingdom",
     code: "UK",
+    flagUrl: "/assets/flags/uk.svg",
     topUniversities: "London Business School, Oxford Saïd, Cambridge Judge",
     duration: "1 Year Fast-Track",
     avgSalary: "£95,000 / Year",
@@ -274,6 +276,7 @@ export const globalMbaCountries = [
   {
     country: "Singapore",
     code: "SGP",
+    flagUrl: "/assets/flags/sgp.svg",
     topUniversities: "INSEAD Asia, NUS, NTU, SMU",
     duration: "10-15 Months",
     avgSalary: "SGD 140,000 / Year",
@@ -283,6 +286,7 @@ export const globalMbaCountries = [
   {
     country: "Canada",
     code: "CAN",
+    flagUrl: "/assets/flags/can.svg",
     topUniversities: "Rotman Toronto, Ivey, McGill Desautels, Schulich",
     duration: "16-20 Months",
     avgSalary: "CAD 110,000 / Year",
@@ -292,6 +296,7 @@ export const globalMbaCountries = [
   {
     country: "United Arab Emirates (Dubai)",
     code: "UAE",
+    flagUrl: "/assets/flags/uae.svg",
     topUniversities: "SP Jain Dubai, University of Wollongong, Amity Dubai",
     duration: "1-2 Years",
     avgSalary: "AED 220,000 / Year",

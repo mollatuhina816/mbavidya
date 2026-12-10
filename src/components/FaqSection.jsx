@@ -12,7 +12,7 @@ export default function FaqSection({ onOpenCounseling }) {
         
         {/* Header */}
         <div className="text-center space-y-3 mb-12">
-          <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-slate-600 font-bold">
+          <span className="text-[11px] font-sans uppercase tracking-[0.2em] text-slate-600 font-bold">
             INQUIRIES & ADMISSIONS ADVISORY
           </span>
           <h2 className="font-vintage text-3xl sm:text-4xl font-bold text-slate-950 tracking-tight">

@@ -123,7 +123,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
         ) : (
           <div>
             <div className="mb-6 space-y-1">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-slate-600 font-bold block">
+              <span className="text-[10px] font-sans uppercase tracking-widest text-slate-600 font-bold block">
                 ADVISORY & FORM SUBSIDY
               </span>
               <h3 className="font-vintage text-2xl font-bold text-slate-950 tracking-tight">
@@ -138,7 +138,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
               {formData.collegeInterest && (
                 <div className="p-2.5 rounded-xl bg-white border border-[#CBD5E1] text-slate-800 flex items-center justify-between shadow-xs">
                   <span>Selected College: <strong>{formData.collegeInterest}</strong></span>
-                  <span className="text-[10px] font-mono bg-slate-900 text-white px-2 py-0.5 rounded font-bold">50% Off</span>
+                  <span className="text-[10px] font-sans bg-slate-900 text-white px-2 py-0.5 rounded font-bold">50% Off</span>
                 </div>
               )}
 
@@ -149,7 +149,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
               )}
 
               <div>
-                <label className="block text-xs font-mono uppercase text-slate-700 font-semibold mb-1">
+                <label className="block text-xs font-sans uppercase text-slate-700 font-semibold mb-1">
                   Full Name *
                 </label>
                 <div className="relative">
@@ -167,7 +167,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-mono uppercase text-slate-700 font-semibold mb-1">
+                  <label className="block text-xs font-sans uppercase text-slate-700 font-semibold mb-1">
                     Phone / WhatsApp *
                   </label>
                   <div className="relative">
@@ -184,7 +184,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-mono uppercase text-slate-700 font-semibold mb-1">
+                  <label className="block text-xs font-sans uppercase text-slate-700 font-semibold mb-1">
                     Email Address *
                   </label>
                   <div className="relative">
@@ -203,7 +203,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-mono uppercase text-slate-700 font-semibold mb-1">
+                  <label className="block text-xs font-sans uppercase text-slate-700 font-semibold mb-1">
                     Program
                   </label>
                   <select
@@ -220,7 +220,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-mono uppercase text-slate-700 font-semibold mb-1">
+                  <label className="block text-xs font-sans uppercase text-slate-700 font-semibold mb-1">
                     Preferred City
                   </label>
                   <select
@@ -254,7 +254,7 @@ export default function CounselingModal({ isOpen, onClose, initialData = {} }) {
                 </button>
               </div>
 
-              <div className="flex flex-col items-center justify-center gap-1.5 text-[10px] font-mono text-slate-500 text-center pt-1">
+              <div className="flex flex-col items-center justify-center gap-1.5 text-[10px] font-sans text-slate-500 text-center pt-1">
                 <span>100% PRIVATE • ZERO SPAM ASSURED</span>
                 <div className="flex flex-wrap items-center justify-center gap-1.5 text-[11px] text-slate-700 font-semibold">
                   <Phone className="w-3 h-3 text-[#D49520]" />

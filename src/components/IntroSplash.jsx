@@ -82,7 +82,7 @@ export default function IntroSplash({ onComplete }) {
       <div className="absolute top-6 right-6 z-20">
         <button
           onClick={handleSkip}
-          className="px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/25 text-white/80 hover:text-white border border-white/20 text-xs font-mono uppercase tracking-widest backdrop-blur-md transition-all flex items-center gap-1.5 cursor-pointer shadow-lg"
+          className="px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/25 text-white/80 hover:text-white border border-white/20 text-xs font-sans uppercase tracking-widest backdrop-blur-md transition-all flex items-center gap-1.5 cursor-pointer shadow-lg"
         >
           <span>Skip Intro</span>
           <ArrowRight className="w-3 h-3" />
@@ -128,7 +128,7 @@ export default function IntroSplash({ onComplete }) {
 
             {/* Glowing Brand Tagline underneath */}
             <div className="mt-8 text-center space-y-2 opacity-95 transition-opacity duration-500">
-              <div className="flex items-center justify-center gap-2 text-white font-mono text-[11px] sm:text-xs tracking-[0.3em] uppercase drop-shadow-[0_0_12px_rgba(255,255,255,0.8)]">
+              <div className="flex items-center justify-center gap-2 text-white font-sans text-[11px] sm:text-xs tracking-[0.3em] uppercase drop-shadow-[0_0_12px_rgba(255,255,255,0.8)]">
                 <Sparkles className="w-3.5 h-3.5 text-[#FDCE45] animate-spin" style={{ animationDuration: '4s' }} />
                 <span className="font-bold text-white">Knowledge for Leaders</span>
                 <Sparkles className="w-3.5 h-3.5 text-[#FDCE45] animate-spin" style={{ animationDuration: '4s' }} />
@@ -142,7 +142,7 @@ export default function IntroSplash({ onComplete }) {
                 ></div>
               </div>
 
-              <p className="text-[10px] font-mono tracking-widest text-white/60 uppercase pt-1">
+              <p className="text-[10px] font-sans tracking-widest text-white/60 uppercase pt-1">
                 Academic Advisory • Est. 2026
               </p>
             </div>
@@ -153,7 +153,7 @@ export default function IntroSplash({ onComplete }) {
       </div>
 
       {/* Bottom Hint */}
-      <div className="absolute bottom-6 text-[11px] font-mono tracking-widest text-white/40 uppercase">
+      <div className="absolute bottom-6 text-[11px] font-sans tracking-widest text-white/40 uppercase">
         Click anywhere to continue
       </div>
     </div>

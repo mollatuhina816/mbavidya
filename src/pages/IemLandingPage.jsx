@@ -185,7 +185,7 @@ export default function IemLandingPage() {
             <span>←</span>
             <span>MBA Vidya • Official Admission Partner</span>
           </Link>
-          <div className="flex flex-wrap items-center gap-3 font-mono text-[11px]">
+          <div className="flex flex-wrap items-center gap-3 font-sans text-[11px]">
             <span className="text-emerald-400 font-bold">ADMISSIONS {page.session || '2026-27'}</span>
             <span className="text-slate-600">|</span>
             <a href={iemTelHref} className="text-white hover:text-emerald-400 font-bold transition-colors">

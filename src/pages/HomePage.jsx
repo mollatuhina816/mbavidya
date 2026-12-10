@@ -116,7 +116,7 @@ export default function HomePage({ initialSubpage = null, isCollegeDetail = fals
       ) || null;
 
     return (
-      <div className="min-h-screen bg-[#ECEEF2] text-slate-900 flex flex-col font-['Plus_Jakarta_Sans',sans-serif]">
+      <div className="min-h-screen bg-[#ECEEF2] text-slate-900 flex flex-col font-sans">
         <CollegeDetailPage
           college={matchedCollege}
           onBack={() => {
@@ -148,7 +148,7 @@ export default function HomePage({ initialSubpage = null, isCollegeDetail = fals
   // ========================================================
   if (initialSubpage) {
     return (
-      <div className="min-h-screen bg-[#ECEEF2] text-slate-900 flex flex-col font-['Plus_Jakarta_Sans',sans-serif]">
+      <div className="min-h-screen bg-[#ECEEF2] text-slate-900 flex flex-col font-sans">
         <SubpageView
           subpageId={initialSubpage}
           onBack={() => {
@@ -188,7 +188,7 @@ export default function HomePage({ initialSubpage = null, isCollegeDetail = fals
   // 3. Main Dynamic MBA Vidya Homepage (/)
   // ========================================================
   return (
-    <div className="min-h-screen bg-[#ECEEF2] text-slate-900 flex flex-col font-['Plus_Jakarta_Sans',sans-serif] selection:bg-slate-900 selection:text-white">
+    <div className="min-h-screen bg-[#ECEEF2] text-slate-900 flex flex-col font-sans selection:bg-slate-900 selection:text-white">
       <Navbar
         onOpenCounseling={handleOpenCounseling}
         onNavigateSubpage={handleNavigateSubpage}

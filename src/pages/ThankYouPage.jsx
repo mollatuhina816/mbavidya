@@ -10,12 +10,35 @@ export default function ThankYouPage() {
   const [countdown, setCountdown] = useState(10);
 
   const source = searchParams.get('source') || '';
+  const chosenCountry = searchParams.get('country') || '';
   const urlName = searchParams.get('name') || '';
   let storedName = '';
   try {
     storedName = sessionStorage.getItem('leadName') || '';
   } catch {}
   const leadFirstName = (urlName || storedName).trim().split(/\s+/)[0] || '';
+
+  const returnPath =
+    source === 'iem'
+      ? '/iem'
+      : source === 'bibs'
+        ? '/bibs'
+        : source === 'eiilm'
+          ? '/eiilm'
+          : source === 'counsellor-application'
+            ? '/counsellor-application'
+            : '/';
+
+  const returnLabel =
+    source === 'iem'
+      ? 'IEM Page'
+      : source === 'bibs'
+        ? 'BIBS Page'
+        : source === 'eiilm'
+          ? 'EIILM Page'
+          : source === 'counsellor-application'
+            ? 'Counsellor Application'
+            : 'Home';
 
   useEffect(() => {
     try {
@@ -31,7 +54,7 @@ export default function ThankYouPage() {
       setCountdown((prev) => {
         if (prev <= 1) {
           clearInterval(iv);
-          navigate(source === 'iem' ? '/iem' : '/');
+          navigate(returnPath);
           return 0;
         }
         return prev - 1;
@@ -39,7 +62,7 @@ export default function ThankYouPage() {
     }, 1000);
 
     return () => clearInterval(iv);
-  }, [navigate, source]);
+  }, [navigate, returnPath]);
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white flex items-center justify-center px-4 py-12">
@@ -64,7 +87,15 @@ export default function ThankYouPage() {
             <p className="text-white/80 text-sm sm:text-base md:text-lg max-w-2xl">
               Your application for{' '}
               <strong className="text-emerald-400">
-                {source === 'iem' ? `IEM Kolkata MBA (${settings.admissionCycle || '2026-27'})` : `MBA Vidya Admissions ${settings.admissionCycle || '2026-27'}`}
+                {source === 'iem'
+                  ? `IEM Kolkata MBA (${settings.admissionCycle || '2026-27'})`
+                  : source === 'bibs'
+                    ? `BIBS Kolkata MBA (${settings.admissionCycle || '2026-27'})`
+                    : source === 'eiilm'
+                      ? `EIILM Kolkata MBA (${settings.admissionCycle || '2026-27'})`
+                      : source === 'counsellor-application'
+                        ? `Global MBA Counselling${chosenCountry ? ` — ${chosenCountry}` : ''} (${settings.admissionCycle || '2026-27'})`
+                        : `MBA Vidya Admissions ${settings.admissionCycle || '2026-27'}`}
               </strong>{' '}
               has been submitted successfully. Our admissions team will reach out to you shortly.
             </p>
@@ -76,7 +107,13 @@ export default function ThankYouPage() {
               </div>
               <div className="rounded-2xl bg-white/5 border border-white/10 p-4">
                 <div className="text-xl md:text-2xl font-black text-amber-400">
-                  {source === 'iem' ? '₹18 LPA' : '₹34 LPA'}
+                  {source === 'iem'
+                    ? '₹18 LPA'
+                    : source === 'bibs'
+                      ? '₹13.6 LPA'
+                      : source === 'eiilm'
+                        ? '₹25 LPA'
+                        : '₹34 LPA'}
                 </div>
                 <div className="text-xs text-white/60 mt-1">Highest Package</div>
               </div>
@@ -88,10 +125,10 @@ export default function ThankYouPage() {
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-4">
               <Link
-                to={source === 'iem' ? '/iem' : '/'}
+                to={returnPath}
                 className="px-6 py-3 rounded-2xl bg-white text-slate-900 font-semibold shadow-lg hover:shadow-2xl transition"
               >
-                ← Back to {source === 'iem' ? 'IEM Page' : 'Home'}
+                ← Back to {returnLabel}
               </Link>
               <Link
                 to="/colleges"
@@ -100,7 +137,7 @@ export default function ThankYouPage() {
                 🎓 Explore 64+ Colleges
               </Link>
               <a
-                href={`https://wa.me/${source === 'iem' ? '916292252486' : (whatsappClean || '919051772900')}`}
+                href={`https://wa.me/${['iem', 'bibs', 'eiilm', 'counsellor-application'].includes(source) ? '916292252486' : (whatsappClean || '919051772900')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 rounded-2xl border-2 border-white/30 text-white font-semibold hover:bg-white/10 transition"
@@ -109,7 +146,7 @@ export default function ThankYouPage() {
               </a>
             </div>
 
-            <div className="text-xs text-white/60 mt-2 font-mono">
+            <div className="text-xs text-white/60 mt-2 font-sans">
               Redirecting automatically in <span className="text-emerald-400 font-bold">{countdown}s</span>…
             </div>
           </div>

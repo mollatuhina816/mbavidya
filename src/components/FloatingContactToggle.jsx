@@ -16,16 +16,35 @@ export default function FloatingContactToggle() {
   );
 
   const isIemRoute = location.pathname.startsWith('/iem');
+  const isBibsRoute = location.pathname.startsWith('/bibs');
+  const isEiilmRoute = location.pathname.startsWith('/eiilm');
+  const isCounsellorRoute = location.pathname.startsWith('/counsellor-application');
   const iemPhone = iem?.hero?.counselingPhone || '+91 6292 252 486';
   const iemWhatsapp = String(iem?.hero?.whatsappNumber || '916292252486').replace(/[^0-9]/g, '');
 
-  const primaryNumberDisplay = isIemRoute ? iemPhone : (settings.primaryPhone || '+91 90517 72900');
+  const primaryNumberDisplay = isIemRoute
+    ? iemPhone
+    : isBibsRoute || isEiilmRoute
+      ? '+91 6292 252 486'
+      : isCounsellorRoute
+        ? '+91 62922 52486'
+        : (settings.primaryPhone || '+91 90517 72900');
+
   const callHref = isIemRoute
     ? `tel:${String(iemPhone).replace(/\s+/g, '')}`
-    : (primaryTelHref || 'tel:+919051772900');
+    : isBibsRoute || isEiilmRoute || isCounsellorRoute
+      ? 'tel:+916292252486'
+      : (primaryTelHref || 'tel:+919051772900');
+
   const whatsappHref = isIemRoute
     ? `https://wa.me/${iemWhatsapp}?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20IEM%20Kolkata%20MBA%202026-27%20admission.`
-    : `https://wa.me/${whatsappClean || '919051772900'}?text=Hello%20MBA%20Vidya%20Desk,%20I%20need%20academic%20guidance%20for%20Indian%20B-School%20admissions.`;
+    : isBibsRoute
+      ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20BIBS%20Kolkata%20MBA%202026-27%20admission.`
+      : isEiilmRoute
+        ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20EIILM%20Kolkata%20MBA%202026-27%20admission.`
+        : isCounsellorRoute
+          ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Global%20Desk,%20I%20need%20counselling%20for%20MBA%20Abroad%202026-27%20admissions.`
+          : `https://wa.me/${whatsappClean || '919051772900'}?text=Hello%20MBA%20Vidya%20Desk,%20I%20need%20academic%20guidance%20for%20Indian%20B-School%20admissions.`;
 
   return (
     <div
@@ -50,10 +69,10 @@ export default function FloatingContactToggle() {
           className="group flex items-center gap-2.5 pl-3.5 pr-1.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-emerald-200 hover:border-[#25D366] shadow-lg hover:shadow-emerald-500/25 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
         >
           <div className="flex flex-col items-end leading-tight">
-            <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-emerald-700">
+            <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-emerald-700">
               WhatsApp
             </span>
-            <span className="text-[11px] font-mono font-bold text-slate-900">
+            <span className="text-[11px] font-sans font-bold text-slate-900">
               {primaryNumberDisplay}
             </span>
           </div>
@@ -76,10 +95,10 @@ export default function FloatingContactToggle() {
           className="group flex items-center gap-2.5 pl-3.5 pr-1.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-[#D49520]/50 hover:border-[#D49520] shadow-lg hover:shadow-amber-500/20 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
         >
           <div className="flex flex-col items-end leading-tight">
-            <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#8A570A]">
+            <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8A570A]">
               Call Now
             </span>
-            <span className="text-[11px] font-mono font-bold text-slate-900">
+            <span className="text-[11px] font-sans font-bold text-slate-900">
               {primaryNumberDisplay}
             </span>
           </div>
@@ -115,7 +134,7 @@ export default function FloatingContactToggle() {
           <>
             <PhoneCall className="w-4 h-4 text-[#FDCE45]" />
             <MessageSquare className="w-4 h-4 text-[#25D366] hidden sm:inline" />
-            <span className="hidden sm:inline text-xs font-mono font-bold tracking-wider uppercase text-white">
+            <span className="hidden sm:inline text-xs font-sans font-bold tracking-wider uppercase text-white">
               Call / WhatsApp
             </span>
           </>

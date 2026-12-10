@@ -23,7 +23,7 @@ export default function VideoModal({ isOpen, onClose, videoUrl, title }) {
         
         {/* Header */}
         <div className="flex items-center justify-between px-5 py-3.5 border-b border-[#CBD5E1] bg-white">
-          <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-900 font-bold">
+          <div className="flex items-center gap-2 text-xs font-sans uppercase tracking-wider text-slate-900 font-bold">
             <Video className="w-4 h-4 text-slate-700" />
             <span className="truncate">{title || 'Campus Tour & B-School Walkthrough'}</span>
           </div>
@@ -48,7 +48,7 @@ export default function VideoModal({ isOpen, onClose, videoUrl, title }) {
         </div>
 
         {/* Bottom Banner */}
-        <div className="px-5 py-2.5 bg-white flex items-center justify-between text-[11px] font-mono text-slate-600 border-t border-[#CBD5E1]">
+        <div className="px-5 py-2.5 bg-white flex items-center justify-between text-[11px] font-sans text-slate-600 border-t border-[#CBD5E1]">
           <span>AUTHENTIC CAMPUS MEDIA</span>
           <span className="text-slate-900 font-bold">ADMISSIONS 2026-27</span>
         </div>

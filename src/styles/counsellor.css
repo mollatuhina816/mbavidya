@@ -1,0 +1,181 @@
+/* ==========================================================================
+   MBA Vidya Global Concierge — Unique Editorial Stylesheet
+   Palette: Warm Ivory (#F9F8F4) • Deep Forest Emerald (#0B1F22)
+            Rich Teal (#0F766E) • Warm Imperial Copper (#C86D2D)
+   ========================================================================== */
+
+.counsellor-page {
+  --mv-ivory: #f9f8f4;
+  --mv-stone: #e7e3d8;
+  --mv-emerald: #0b1f22;
+  --mv-emerald-mid: #13353a;
+  --mv-teal: #0f766e;
+  --mv-copper: #c86d2d;
+  --mv-copper-bright: #e0823d;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--mv-ivory);
+  color: var(--mv-emerald);
+  overflow-x: clip;
+}
+
+.counsellor-page h1,
+.counsellor-page h2,
+.counsellor-page h3,
+.counsellor-page h4 {
+  font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+}
+
+/* Subtle Architectural Dot Grid */
+.mv-atlas-grid {
+  background-image: radial-gradient(rgba(11, 31, 34, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Editorial Copper-to-Teal Display Accent Text */
+.mv-accent-text {
+  background: linear-gradient(125deg, #0f766e 0%, #c86d2d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Primary Dark Forest-Emerald Button with Warm Copper Glow */
+.mv-btn-emerald {
+  background: linear-gradient(135deg, #0b1f22 0%, #14383d 100%);
+  color: #ffffff;
+  border: 1px solid rgba(200, 109, 45, 0.45);
+  border-radius: 14px;
+  font-weight: 700;
+  box-shadow: 0 10px 26px -8px rgba(11, 31, 34, 0.38);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+  cursor: pointer;
+}
+
+.mv-btn-emerald:hover {
+  transform: translateY(-2px);
+  border-color: #e0823d;
+  box-shadow: 0 16px 34px -8px rgba(200, 109, 45, 0.35), 0 8px 20px -8px rgba(11, 31, 34, 0.45);
+}
+
+.mv-btn-emerald:active {
+  transform: translateY(0);
+}
+
+/* Warm Copper CTA Button */
+.mv-btn-copper {
+  background: linear-gradient(135deg, #c86d2d 0%, #a8551d 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  font-weight: 700;
+  box-shadow: 0 10px 26px -8px rgba(200, 109, 45, 0.45);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+  cursor: pointer;
+}
+
+.mv-btn-copper:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 16px 34px -8px rgba(200, 109, 45, 0.55);
+}
+
+/* Editorial Outline Button */
+.mv-btn-outline {
+  background: #ffffff;
+  color: #0b1f22;
+  border: 1.5px solid #d4cfc2;
+  border-radius: 14px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.mv-btn-outline:hover {
+  border-color: #0f766e;
+  background: #f0fdfa;
+  transform: translateY(-2px);
+}
+
+/* Bespoke Country Destination Boarding-Pass Card */
+.mv-country-card {
+  background: #ffffff;
+  border: 1px solid #e5e0d5;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px -10px rgba(11, 31, 34, 0.08);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+}
+
+.mv-country-card:hover {
+  transform: translateY(-6px);
+  border-color: #c86d2d;
+  box-shadow: 0 26px 52px -18px rgba(11, 31, 34, 0.18), 0 0 0 1px rgba(200, 109, 45, 0.16);
+}
+
+.mv-country-card img.country-photo {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mv-country-card:hover img.country-photo {
+  transform: scale(1.07);
+}
+
+/* Smooth Entrance & Ambient Motion */
+@keyframes mvFadeRise {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mvPassportFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes mvStampSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.mv-fade-rise {
+  animation: mvFadeRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.mv-passport-float {
+  animation: mvPassportFloat 6s ease-in-out infinite;
+}
+
+.mv-stamp-spin {
+  animation: mvStampSpin 26s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mv-fade-rise,
+  .mv-passport-float,
+  .mv-stamp-spin {
+    animation: none;
+  }
+  .mv-country-card,
+  .mv-btn-emerald,
+  .mv-btn-copper {
+    transition: none;
+  }
+}

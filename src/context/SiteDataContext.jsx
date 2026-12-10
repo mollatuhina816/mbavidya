@@ -17,6 +17,8 @@ const DEFAULT_SETTINGS = {
   email: 'admissions@mbavidya.in',
   admissionCycle: '2026-27',
   shortsVideoId: 'Jsqv4uUrnM4',
+  razorpayPaymentUrl: 'https://rzp.io/rzp/CW9aPTqM',
+  counsellingFeeAmount: '1000',
   iemScriptUrl:
     'https://script.google.com/macros/s/AKfycbzO0XwNrNc5BqJm6r8s9rVXbZMHzKngwkgYkBNsWkgdmKsc6V5k1v_ygbGl4z-UaH5yFg/exec'
 };

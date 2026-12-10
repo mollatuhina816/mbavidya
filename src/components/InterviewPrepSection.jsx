@@ -57,12 +57,12 @@ export default function InterviewPrepSection({ onOpenCounseling, onNavigateSubpa
           {/* LEFT COLUMN: Overview & Key Highlights */}
           <div className="lg:col-span-6 space-y-6">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-mono uppercase tracking-[0.2em] font-bold shadow-2xs backdrop-blur-sm">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-sans uppercase tracking-[0.2em] font-bold shadow-2xs backdrop-blur-sm">
                 <Sparkles className="w-3.5 h-3.5 text-[#D49520]" />
                 1-ON-1 EXECUTIVE COACHING • ONLINE & OFFLINE
               </span>
 
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-900/80 border border-[#D49520]/40 text-[#FDCE45] text-[10px] font-mono uppercase tracking-wider font-bold backdrop-blur-sm shadow-2xs">
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-900/80 border border-[#D49520]/40 text-[#FDCE45] text-[10px] font-sans uppercase tracking-wider font-bold backdrop-blur-sm shadow-2xs">
                 <Brain className="w-3 h-3 text-[#FDCE45]" />
                 AI TELEMETRY • LIVE RUBRIC
               </span>
@@ -124,7 +124,7 @@ export default function InterviewPrepSection({ onOpenCounseling, onNavigateSubpa
                 key={i}
                 className="textured-card-vintage rounded-2xl p-4 sm:p-5 border border-white/90 bg-white/85 backdrop-blur-md hover:bg-white/95 hover:border-[#D49520]/70 flex items-start gap-4 shadow-sm hover:shadow-md transition-all duration-300 group"
               >
-                <div className="w-10 h-10 rounded-xl bg-slate-950 border border-[#D49520]/50 text-[#FDCE45] flex items-center justify-center font-mono font-bold text-xs shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-xl bg-slate-950 border border-[#D49520]/50 text-[#FDCE45] flex items-center justify-center font-sans font-bold text-xs shrink-0 shadow-sm group-hover:scale-105 transition-transform">
                   {st.step}
                 </div>
                 <div>

@@ -46,7 +46,7 @@ export default function Footer({ onOpenCounseling, onSelectCity, onNavigateSubpa
               MBA Vidya is an academic advisory and admission enablement network dedicated to India's premier management institutions. Providing verified placement metrics, subsidized application rates, and 1-on-1 on-board faculty guidance.
             </p>
 
-            <div className="pt-2 space-y-2 font-mono text-[11px]">
+            <div className="pt-2 space-y-2 font-sans text-[11px]">
               <div className="flex flex-wrap items-center gap-2 text-slate-800">
                 <Phone className="w-3.5 h-3.5 text-[#D49520] shrink-0" />
                 <a href={primaryTelHref} className="hover:text-black hover:underline transition-colors font-semibold">
@@ -72,7 +72,7 @@ export default function Footer({ onOpenCounseling, onSelectCity, onNavigateSubpa
 
           {/* Dedicated Subpages Links (4 cols) */}
           <div className="lg:col-span-4 space-y-3">
-            <h4 className="text-xs font-mono uppercase tracking-wider text-slate-900 font-bold">
+            <h4 className="text-xs font-sans uppercase tracking-wider text-slate-900 font-bold">
               Institutional Subpages
             </h4>
             <ul className="space-y-2 text-xs">
@@ -93,7 +93,7 @@ export default function Footer({ onOpenCounseling, onSelectCity, onNavigateSubpa
           {/* Advisory Desk Box (4 cols) */}
           <div className="lg:col-span-4 space-y-4">
             <div className="p-5 rounded-2xl vintage-card border border-[#CBD5E1] space-y-3 shadow-sm">
-              <span className="text-[10px] font-mono uppercase tracking-widest text-slate-600 font-bold block">
+              <span className="text-[10px] font-sans uppercase tracking-widest text-slate-600 font-bold block">
                 ADMISSIONS 2026-27
               </span>
               <h5 className="font-vintage text-base font-bold text-slate-950">Need Personal College Shortlisting?</h5>
@@ -113,10 +113,10 @@ export default function Footer({ onOpenCounseling, onSelectCity, onNavigateSubpa
 
         {/* City-Wise Directory Links for SEO */}
         <div className="py-8 border-b border-[#CBD5E1] space-y-2">
-          <div className="text-[10px] font-mono text-slate-600 uppercase tracking-widest font-bold">
+          <div className="text-[10px] font-sans text-slate-600 uppercase tracking-widest font-bold">
             EXPLORE TOP INDIAN MANAGEMENT HUBS BY METROPOLIS:
           </div>
-          <div className="flex flex-wrap gap-2 text-[11px] font-mono">
+          <div className="flex flex-wrap gap-2 text-[11px] font-sans">
             {topCities.map((city) => (
               <a
                 key={city}
@@ -131,13 +131,16 @@ export default function Footer({ onOpenCounseling, onSelectCity, onNavigateSubpa
         </div>
 
         {/* Bottom Disclaimers & Copyright */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-slate-600 text-center sm:text-left">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-sans text-slate-600 text-center sm:text-left">
           <p>
             © {new Date().getFullYear()} MBA VIDYA (MBAVIDYA.IN) • EST. 2026 • ALL RIGHTS RESERVED.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link to="/colleges" className="hover:text-black transition-colors">DIRECTORY</Link>
             <Link to="/iem" className="hover:text-black transition-colors font-bold text-slate-900">IEM 2026-27</Link>
+            <Link to="/bibs" className="hover:text-black transition-colors font-bold text-slate-900">BIBS 2026-27</Link>
+            <Link to="/eiilm" className="hover:text-black transition-colors font-bold text-slate-900">EIILM 2026-27</Link>
+            <Link to="/counsellor-application" className="hover:text-black transition-colors font-bold text-[#0F766E]">ABROAD COUNSELLING</Link>
             <a href="#gdpi-classes" className="hover:text-black transition-colors">GD/PI</a>
             <a href="#management-times" className="hover:text-black transition-colors">E-MAGAZINE</a>
             <a href="#teachers-on-board" className="hover:text-black transition-colors">FACULTY</a>

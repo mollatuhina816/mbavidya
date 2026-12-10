@@ -115,7 +115,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
            ======================================================== */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl space-y-3">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-mono uppercase tracking-[0.2em] font-bold shadow-2xs">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-sans uppercase tracking-[0.2em] font-bold shadow-2xs">
               <Sparkles className="w-3.5 h-3.5 text-[#D49520]" />
               EXECUTIVE FINISHING SCHOOL • ONLINE & OFFLINE
             </span>
@@ -197,7 +197,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
 
                     {/* Top Badges & Animated Soundwave */}
                     <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between text-white pointer-events-none z-10">
-                      <span className="px-3 py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-[#D49520]/50 text-[#FDCE45] font-mono text-[10px] font-bold flex items-center gap-1.5 shadow-sm">
+                      <span className="px-3 py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-[#D49520]/50 text-[#FDCE45] font-sans text-[10px] font-bold flex items-center gap-1.5 shadow-sm">
                         <Video className="w-3 h-3 text-[#FDCE45]" />
                         MBA VIDYA PODCAST • 1080P HD
                       </span>
@@ -226,7 +226,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
                     </button>
 
                     {/* Bottom Video Bar */}
-                    <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white text-[11px] font-mono pointer-events-none z-10">
+                    <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white text-[11px] font-sans pointer-events-none z-10">
                       <span className="text-[#FDCE45] font-bold uppercase tracking-wider flex items-center gap-1">
                         <span className="w-1.5 h-1.5 rounded-full bg-[#FDCE45] animate-pulse"></span>
                         22 MIN PODCAST
@@ -241,10 +241,10 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
               {/* Video Title & Takeaway Description */}
               <div className="mt-5 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#FDCE45]/15 border border-[#D49520]/40 text-[#8A570A] text-[10px] font-mono uppercase tracking-widest font-bold">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#FDCE45]/15 border border-[#D49520]/40 text-[#8A570A] text-[10px] font-sans uppercase tracking-widest font-bold">
                     FEATURED GD/PI MASTERCLASS
                   </span>
-                  <span className="text-[10px] font-mono text-emerald-800 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                  <span className="text-[10px] font-sans text-emerald-800 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
                     Trending 2026-27
                   </span>
                 </div>
@@ -282,7 +282,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
                     href="https://youtu.be/-r6wng9nChs?si=WiWyy-gOc72VpUD_"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 rounded-xl text-xs font-mono text-slate-600 hover:text-black flex items-center gap-1 transition-colors"
+                    className="px-3 py-2 rounded-xl text-xs font-sans text-slate-600 hover:text-black flex items-center gap-1 transition-colors"
                   >
                     <span>YouTube</span>
                     <ExternalLink className="w-3 h-3 text-slate-400" />
@@ -296,11 +296,11 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
             {/* 2. Key Boardroom Discussion Angles Card (Bottom Left - Fills space seamlessly) */}
             <div className="textured-card-vintage rounded-2xl p-4 sm:p-5 border border-[#CBD5E1] bg-white/95 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <span className="text-[10px] font-mono uppercase tracking-widest text-[#8A570A] font-bold flex items-center gap-1.5">
+                <span className="text-[10px] font-sans uppercase tracking-widest text-[#8A570A] font-bold flex items-center gap-1.5">
                   <Lightbulb className="w-3.5 h-3.5 text-[#D49520]" />
                   WAT & GD DEBATE ANGLES • PANEL CRITERIA
                 </span>
-                <span className="text-[10px] font-mono text-slate-500 font-semibold bg-slate-100 px-2 py-0.5 rounded">IIM / XLRI Focus</span>
+                <span className="text-[10px] font-sans text-slate-500 font-semibold bg-slate-100 px-2 py-0.5 rounded">IIM / XLRI Focus</span>
               </div>
 
               <h4 className="font-vintage text-base font-bold text-slate-950 mb-2.5">
@@ -309,7 +309,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
               
               <div className="space-y-2 text-xs text-slate-600">
                 <div className="flex items-start gap-2.5 bg-[#F8FAFC] p-3 rounded-xl border border-slate-200">
-                  <span className="w-5 h-5 rounded-full bg-[#FDCE45]/30 text-[#8A570A] font-mono font-bold flex items-center justify-center shrink-0 text-[10px] mt-0.5">1</span>
+                  <span className="w-5 h-5 rounded-full bg-[#FDCE45]/30 text-[#8A570A] font-sans font-bold flex items-center justify-center shrink-0 text-[10px] mt-0.5">1</span>
                   <div>
                     <strong className="text-slate-900 font-semibold">Empathy & Moral Accountability:</strong>
                     <span className="text-slate-600 ml-1">AI synthesizes patterns, but boardroom crises require ethical discretion, intuitive courage, and human responsibility.</span>
@@ -317,7 +317,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
                 </div>
 
                 <div className="flex items-start gap-2.5 bg-[#F8FAFC] p-3 rounded-xl border border-slate-200">
-                  <span className="w-5 h-5 rounded-full bg-[#FDCE45]/30 text-[#8A570A] font-mono font-bold flex items-center justify-center shrink-0 text-[10px] mt-0.5">2</span>
+                  <span className="w-5 h-5 rounded-full bg-[#FDCE45]/30 text-[#8A570A] font-sans font-bold flex items-center justify-center shrink-0 text-[10px] mt-0.5">2</span>
                   <div>
                     <strong className="text-slate-900 font-semibold">Spontaneous Contextual Judgment:</strong>
                     <span className="text-slate-600 ml-1">In high-stakes corporate negotiations, reading micro-expressions and unsaid body language beats pre-trained AI prompts.</span>
@@ -331,11 +331,11 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
               <div className="absolute top-0 right-0 w-32 h-32 bg-[#FDCE45]/10 rounded-full blur-2xl pointer-events-none"></div>
 
               <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-                <span className="px-2.5 py-0.5 rounded-full bg-[#FDCE45]/20 border border-[#FDCE45]/40 text-[#FDCE45] text-[10px] font-mono uppercase tracking-widest font-bold flex items-center gap-1">
+                <span className="px-2.5 py-0.5 rounded-full bg-[#FDCE45]/20 border border-[#FDCE45]/40 text-[#FDCE45] text-[10px] font-sans uppercase tracking-widest font-bold flex items-center gap-1">
                   <Award className="w-3 h-3 text-[#FDCE45]" />
                   1-ON-1 EXECUTIVE EVALUATION
                 </span>
-                <span className="text-[10px] font-mono text-emerald-400 font-semibold flex items-center gap-1">
+                <span className="text-[10px] font-sans text-emerald-400 font-semibold flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
                   Slots Open Today
                 </span>
@@ -352,15 +352,15 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
               <div className="grid grid-cols-3 gap-2 py-2.5 px-3 rounded-xl bg-white/5 border border-white/10 mb-4 text-center">
                 <div>
                   <div className="font-vintage text-base font-bold text-[#FDCE45]">98.6%</div>
-                  <div className="text-[9px] font-mono text-slate-300 uppercase">Convert Rate</div>
+                  <div className="text-[9px] font-sans text-slate-300 uppercase">Convert Rate</div>
                 </div>
                 <div className="border-x border-white/10">
                   <div className="font-vintage text-base font-bold text-white">1:1</div>
-                  <div className="text-[9px] font-mono text-slate-300 uppercase">Panel Mentors</div>
+                  <div className="text-[9px] font-sans text-slate-300 uppercase">Panel Mentors</div>
                 </div>
                 <div>
                   <div className="font-vintage text-base font-bold text-[#FDCE45]">48-Hr</div>
-                  <div className="text-[9px] font-mono text-slate-300 uppercase">Scorecard</div>
+                  <div className="text-[9px] font-sans text-slate-300 uppercase">Scorecard</div>
                 </div>
               </div>
 
@@ -385,11 +385,11 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
           <div className="lg:col-span-6 xl:col-span-6 space-y-4">
             
             <div className="flex items-center justify-between pb-1">
-              <span className="text-[11px] font-mono uppercase tracking-widest text-[#8A570A] font-bold flex items-center gap-1.5">
+              <span className="text-[11px] font-sans uppercase tracking-widest text-[#8A570A] font-bold flex items-center gap-1.5">
                 <Layers className="w-3.5 h-3.5 text-[#D49520]" />
                 GD/PI CURRICULUM TOPICS & FINISHING MODULES
               </span>
-              <span className="text-[11px] font-mono text-slate-500">4 Modules</span>
+              <span className="text-[11px] font-sans text-slate-500">4 Modules</span>
             </div>
 
             {topicCards.map((topic) => {
@@ -417,7 +417,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
                       </div>
                       
                       <div>
-                        <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-slate-500">
+                        <span className="text-[10px] font-sans uppercase tracking-wider font-bold text-slate-500">
                           MODULE {topic.moduleNumber} • {topic.tag}
                         </span>
                         <h4 className="font-vintage text-base sm:text-lg font-bold text-slate-950 leading-snug">
@@ -453,13 +453,13 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
                           interest: `GD/PI Topic: ${topic.title}` 
                         });
                       }}
-                      className="text-[11px] font-mono uppercase tracking-wider font-bold text-slate-800 hover:text-black flex items-center gap-1 group/btn cursor-pointer"
+                      className="text-[11px] font-sans uppercase tracking-wider font-bold text-slate-800 hover:text-black flex items-center gap-1 group/btn cursor-pointer"
                     >
                       <span>Inquire This Module</span>
                       <ArrowRight className="w-3 h-3 text-[#D49520] group-hover/btn:translate-x-1 transition-transform" />
                     </button>
 
-                    <span className="text-[10px] font-mono text-slate-500">
+                    <span className="text-[10px] font-sans text-slate-500">
                       Live Cohort Ready
                     </span>
                   </div>
@@ -478,7 +478,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
         <div className="vintage-card rounded-3xl p-6 sm:p-8 border border-[#CBD5E1] shadow-md bg-white">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#E2E8F0]">
             <div>
-              <span className="text-[11px] font-mono uppercase tracking-wider text-slate-600 font-bold flex items-center gap-1.5">
+              <span className="text-[11px] font-sans uppercase tracking-wider text-slate-600 font-bold flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-[#FDCE45] animate-pulse"></span>
                 ACTIVE BATCH TIMETABLE • 2026-27
               </span>
@@ -489,7 +489,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
             
             <button
               onClick={() => onNavigateSubpage('gd-pi-prep')}
-              className="text-xs font-mono uppercase tracking-wider text-slate-800 hover:text-black flex items-center gap-1 cursor-pointer font-bold"
+              className="text-xs font-sans uppercase tracking-wider text-slate-800 hover:text-black flex items-center gap-1 cursor-pointer font-bold"
             >
               <span>View Full Syllabus & Centers</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -499,7 +499,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-6">
             {upcomingBatches.map((b, idx) => (
               <div key={idx} className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#CBD5E1] space-y-2 shadow-xs hover:border-[#D49520]/50 transition-colors">
-                <div className="flex items-center justify-between text-[10px] font-mono text-slate-500">
+                <div className="flex items-center justify-between text-[10px] font-sans text-slate-500">
                   <span>{b.days}</span>
                   <span className="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold border border-emerald-200">
                     {b.status}
@@ -507,7 +507,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
                 </div>
                 <h4 className="font-vintage text-sm font-bold text-slate-950">{b.title}</h4>
                 <p className="text-xs text-slate-600">{b.mode}</p>
-                <div className="text-[11px] font-mono text-slate-500 font-semibold">{b.timings}</div>
+                <div className="text-[11px] font-sans text-slate-500 font-semibold">{b.timings}</div>
               </div>
             ))}
           </div>

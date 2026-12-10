@@ -62,6 +62,8 @@ const DEFAULT_SETTINGS = {
   email: 'admissions@mbavidya.in',
   admissionCycle: '2026-27',
   shortsVideoId: 'Jsqv4uUrnM4',
+  razorpayPaymentUrl: 'https://rzp.io/rzp/CW9aPTqM',
+  counsellingFeeAmount: '1000',
   iemScriptUrl: 'https://script.google.com/macros/s/AKfycbzO0XwNrNc5BqJm6r8s9rVXbZMHzKngwkgYkBNsWkgdmKsc6V5k1v_ygbGl4z-UaH5yFg/exec'
 };
 
@@ -319,6 +321,9 @@ function seedIfEmpty() {
   Object.entries(DEFAULT_SETTINGS).forEach(([k, v]) => {
     upsertSetting.run(k, String(v));
   });
+  // Ensure empty razorpayPaymentUrl is populated with the default Razorpay Payment Page link
+  db.prepare("UPDATE site_settings SET value = ? WHERE key = 'razorpayPaymentUrl' AND (value IS NULL OR TRIM(value) = '')")
+    .run(DEFAULT_SETTINGS.razorpayPaymentUrl);
 
   // 10. Seed MBA Vidya YouTube Shorts
   const shortsCount = db.prepare('SELECT COUNT(*) AS cnt FROM youtube_shorts').get().cnt;

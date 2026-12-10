@@ -120,7 +120,7 @@ export default function Hero({
         {/* ========================================================
             2. TOP INSTITUTIONAL STATUS TICKER (TRANSLUCENT BADGE STRIP)
            ======================================================== */}
-        <div className="px-4 py-2 rounded-2xl bg-white/92 backdrop-blur-md border border-white/70 shadow-sm flex flex-wrap items-center justify-between gap-3 text-xs font-mono text-slate-700">
+        <div className="px-4 py-2 rounded-2xl bg-white/92 backdrop-blur-md border border-white/70 shadow-sm flex flex-wrap items-center justify-between gap-3 text-xs font-sans text-slate-700">
           <div className="flex items-center gap-2">
             <span className="flex h-2 w-2 relative">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#FDCE45] opacity-75"></span>
@@ -168,15 +168,15 @@ export default function Hero({
         <div className="vintage-card rounded-2xl sm:rounded-3xl p-4 sm:p-8 md:p-9 bg-white/92 backdrop-blur-md border border-white/80 shadow-2xl max-w-4xl mx-auto text-center space-y-3.5 sm:space-y-4">
           
           {/* Institutional Badge with Logo Gold Touch */}
-          <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-white border border-[#D49520]/45 text-slate-900 text-[9.5px] sm:text-[11px] font-mono tracking-wider sm:tracking-widest uppercase shadow-xs">
+          <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-white border border-[#D49520]/45 text-slate-900 text-[9.5px] sm:text-[11px] font-sans tracking-wider sm:tracking-widest uppercase shadow-xs">
             <GraduationCap className="w-3.5 h-3.5 text-[#D49520] shrink-0" />
             <span>CENTRAL ACADEMIC ADVISORY COUNCIL • EST. 2026</span>
           </div>
 
-          {/* Majestic Serif Headline with Gold Touch */}
-          <h1 className="font-vintage text-2xl sm:text-4xl md:text-[3.25rem] font-bold text-slate-950 tracking-tight leading-[1.14]">
+          {/* Executive Headline with Gold Touch */}
+          <h1 className="font-heading text-2xl sm:text-4xl md:text-[3.25rem] font-extrabold text-slate-950 tracking-tight leading-[1.14]">
             Architecting India's <br className="hidden sm:inline" />
-            <span className="italic text-gold-gradient font-normal">Next Generation</span> of Business Leaders.
+            <span className="text-gold-gradient font-extrabold">Next Generation</span> of Business Leaders.
           </h1>
 
           {/* Subtitle */}
@@ -213,7 +213,7 @@ export default function Hero({
             </div>
 
             {/* Quick City Filters (Clicking any opens live match modal) */}
-            <div className="flex flex-wrap items-center justify-center gap-1.5 pt-3 text-[11px] font-mono text-slate-600">
+            <div className="flex flex-wrap items-center justify-center gap-1.5 pt-3 text-[11px] font-sans text-slate-600">
               <span className="text-slate-500 font-bold flex items-center gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#D49520]"></span>
                 QUICK CITIES:
@@ -263,19 +263,19 @@ export default function Hero({
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 text-center sm:text-left w-full lg:w-auto pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-200/80">
             <div>
               <div className="text-xl sm:text-2xl font-metric font-extrabold text-slate-950 tracking-tight">64+</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">Indian B-Schools</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase tracking-wider">Indian B-Schools</div>
             </div>
             <div>
               <div className="text-xl sm:text-2xl font-metric font-extrabold text-gold-gradient tracking-tight">₹34 LPA</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">Highest CTC</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase tracking-wider">Highest CTC</div>
             </div>
             <div>
               <div className="text-xl sm:text-2xl font-metric font-extrabold text-gold-gradient tracking-tight">50%</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">Form Fee Subsidy</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase tracking-wider">Form Fee Subsidy</div>
             </div>
             <div>
               <div className="text-xl sm:text-2xl font-metric font-extrabold text-slate-950 tracking-tight">98.4%</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">Convert Ratio</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase tracking-wider">Convert Ratio</div>
             </div>
           </div>
 
@@ -284,7 +284,7 @@ export default function Hero({
         {/* ========================================================
             5. CONTINUOUS SLIDING BACKGROUND CONTROLLER & TOUR TICKER
            ======================================================== */}
-        <div className="px-4 py-2 rounded-2xl bg-slate-950/80 backdrop-blur-md border border-white/20 text-white flex flex-wrap items-center justify-between gap-3 text-[11px] font-mono shadow-lg">
+        <div className="px-4 py-2 rounded-2xl bg-slate-950/80 backdrop-blur-md border border-white/20 text-white flex flex-wrap items-center justify-between gap-3 text-[11px] font-sans shadow-lg">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#FDCE45] animate-pulse"></span>
             <span className="text-[#FDCE45] uppercase font-bold tracking-wider">

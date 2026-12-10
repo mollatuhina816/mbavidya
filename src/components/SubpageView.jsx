@@ -215,7 +215,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="max-w-3xl space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-xs font-mono font-bold tracking-wider uppercase">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-xs font-sans font-bold tracking-wider uppercase">
               <span className="w-2 h-2 rounded-full bg-[#D49520] animate-ping" />
               EXECUTIVE REPOSITORY • 64 PREMIER INSTITUTIONS
             </div>
@@ -231,19 +231,19 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
           <div className="grid grid-cols-2 gap-3 shrink-0">
             <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center shadow-xs">
               <div className="font-vintage text-2xl font-bold text-slate-950">{filteredColleges.length}</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase font-semibold">Institutes Found</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase font-semibold">Institutes Found</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center shadow-xs">
               <div className="font-vintage text-2xl font-bold text-[#B87A14]">₹34.0 LPA</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase font-semibold">Peak Package</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase font-semibold">Peak Package</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center shadow-xs">
               <div className="font-vintage text-2xl font-bold text-emerald-600">100%</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase font-semibold">Verified Convert</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase font-semibold">Verified Convert</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center shadow-xs">
               <div className="font-vintage text-2xl font-bold text-[#8A570A]">BATCH</div>
-              <div className="text-[10px] font-mono text-slate-500 uppercase font-semibold">2026-27 Active</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase font-semibold">2026-27 Active</div>
             </div>
           </div>
         </div>
@@ -297,7 +297,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             <div className="flex items-center p-1 rounded-2xl bg-slate-100 border border-slate-300">
               <button
                 onClick={() => setViewMode('grid')}
-                className={`px-3 py-1.5 rounded-xl text-xs font-mono font-semibold flex items-center gap-1.5 transition-all cursor-pointer ${
+                className={`px-3 py-1.5 rounded-xl text-xs font-sans font-semibold flex items-center gap-1.5 transition-all cursor-pointer ${
                   viewMode === 'grid'
                     ? 'bg-[#FDCE45] text-slate-950 font-bold shadow-sm'
                     : 'text-slate-600 hover:text-slate-900'
@@ -308,7 +308,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
               </button>
               <button
                 onClick={() => setViewMode('ledger')}
-                className={`px-3 py-1.5 rounded-xl text-xs font-mono font-semibold flex items-center gap-1.5 transition-all cursor-pointer ${
+                className={`px-3 py-1.5 rounded-xl text-xs font-sans font-semibold flex items-center gap-1.5 transition-all cursor-pointer ${
                   viewMode === 'ledger'
                     ? 'bg-[#FDCE45] text-slate-950 font-bold shadow-sm'
                     : 'text-slate-600 hover:text-slate-900'
@@ -322,7 +322,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             {activeFiltersCount > 0 && (
               <button
                 onClick={resetAllFilters}
-                className="px-3 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-700 text-xs font-mono flex items-center gap-1.5 transition-colors cursor-pointer group"
+                className="px-3 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-700 text-xs font-sans flex items-center gap-1.5 transition-colors cursor-pointer group"
                 title="Reset all filters"
               >
                 <RotateCcw className="w-3.5 h-3.5 group-hover:-rotate-90 transition-transform text-slate-500" />
@@ -338,7 +338,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
           
           {/* Location Hub Pills */}
           <div className="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar">
-            <span className="text-[11px] font-mono text-slate-500 font-bold uppercase tracking-wider shrink-0 flex items-center gap-1">
+            <span className="text-[11px] font-sans text-slate-500 font-bold uppercase tracking-wider shrink-0 flex items-center gap-1">
               <MapPin className="w-3 h-3 text-[#D49520]" />
               Hub:
             </span>
@@ -357,7 +357,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
               <button
                 key={loc.value}
                 onClick={() => setSelectedLocation(loc.value)}
-                className={`px-3 py-1.5 rounded-xl font-mono text-xs whitespace-nowrap transition-all cursor-pointer border ${
+                className={`px-3 py-1.5 rounded-xl font-sans text-xs whitespace-nowrap transition-all cursor-pointer border ${
                   selectedLocation === loc.value
                     ? 'bg-[#FDCE45] text-slate-950 font-bold border-[#D49520] shadow-sm'
                     : 'bg-slate-100 text-slate-700 border-slate-200 hover:border-slate-300 hover:bg-slate-200/80 hover:text-slate-900'
@@ -375,7 +375,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             <div className="flex items-center justify-between sm:justify-start gap-1.5 bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 lg:px-2.5 lg:py-1">
               <div className="flex items-center gap-1.5 shrink-0">
                 <GraduationCap className="w-3.5 h-3.5 text-slate-500" />
-                <span className="text-[11px] font-mono text-slate-500 uppercase">Degree:</span>
+                <span className="text-[11px] font-sans text-slate-500 uppercase">Degree:</span>
               </div>
               <select
                 value={selectedProgram}
@@ -392,7 +392,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             <div className="flex items-center justify-between sm:justify-start gap-1.5 bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 lg:px-2.5 lg:py-1">
               <div className="flex items-center gap-1.5 shrink-0">
                 <IndianRupee className="w-3.5 h-3.5 text-[#D49520]" />
-                <span className="text-[11px] font-mono text-slate-500 uppercase">Budget:</span>
+                <span className="text-[11px] font-sans text-slate-500 uppercase">Budget:</span>
               </div>
               <select
                 value={selectedFeeBudget}
@@ -411,7 +411,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             <div className="flex items-center justify-between sm:justify-start gap-1.5 bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 lg:px-2.5 lg:py-1">
               <div className="flex items-center gap-1.5 shrink-0">
                 <TrendingUp className="w-3.5 h-3.5 text-emerald-600" />
-                <span className="text-[11px] font-mono text-slate-500 uppercase">Placement:</span>
+                <span className="text-[11px] font-sans text-slate-500 uppercase">Placement:</span>
               </div>
               <select
                 value={selectedAvgPackage}
@@ -430,7 +430,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             <div className="flex items-center justify-between sm:justify-start gap-1.5 bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 lg:px-2.5 lg:py-1">
               <div className="flex items-center gap-1.5 shrink-0">
                 <Award className="w-3.5 h-3.5 text-blue-600" />
-                <span className="text-[11px] font-mono text-slate-500 uppercase">Approval:</span>
+                <span className="text-[11px] font-sans text-slate-500 uppercase">Approval:</span>
               </div>
               <select
                 value={selectedApproval}
@@ -449,7 +449,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             {compareList.length > 0 && (
               <button
                 onClick={() => setIsCompareModalOpen(true)}
-                className="sm:col-span-2 lg:ml-auto inline-flex items-center justify-center gap-1.5 px-3 py-2 lg:py-1 rounded-xl bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-xs font-mono font-bold hover:bg-[#FDCE45]/30 transition-colors cursor-pointer"
+                className="sm:col-span-2 lg:ml-auto inline-flex items-center justify-center gap-1.5 px-3 py-2 lg:py-1 rounded-xl bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-xs font-sans font-bold hover:bg-[#FDCE45]/30 transition-colors cursor-pointer"
               >
                 <Sparkles className="w-3 h-3 text-[#D49520]" />
                 <span>{compareList.length} of 4 Compared (View Matrix →)</span>
@@ -511,7 +511,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                     <button
                       type="button"
                       onClick={() => toggleCompare(c)}
-                      className={`absolute top-3 left-3 z-20 px-3 py-1.5 rounded-xl text-[11px] font-bold font-mono tracking-wide flex items-center gap-1.5 cursor-pointer transition-all duration-300 shadow-md ${
+                      className={`absolute top-3 left-3 z-20 px-3 py-1.5 rounded-xl text-[11px] font-bold font-sans tracking-wide flex items-center gap-1.5 cursor-pointer transition-all duration-300 shadow-md ${
                         isCompared 
                           ? 'bg-[#FDCE45] text-slate-950 ring-2 ring-[#FDCE45] font-extrabold shadow-lg' 
                           : 'bg-white/90 backdrop-blur-md text-slate-800 hover:text-black border border-slate-300 hover:border-[#D49520]'
@@ -526,7 +526,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                     </button>
 
                     {/* Batch/Index Pill on top-right */}
-                    <span className="absolute top-3 right-3 z-20 bg-white/90 backdrop-blur-md text-slate-800 border border-slate-300 text-[10px] font-mono font-bold px-2.5 py-1 rounded-xl shadow-xs">
+                    <span className="absolute top-3 right-3 z-20 bg-white/90 backdrop-blur-md text-slate-800 border border-slate-300 text-[10px] font-sans font-bold px-2.5 py-1 rounded-xl shadow-xs">
                       #{startIndex + idx + 1}
                     </span>
 
@@ -535,7 +535,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                       {c.affiliations && c.affiliations.slice(0, 2).map((a, i) => (
                         <span 
                           key={i} 
-                          className="px-2 py-0.5 rounded-md bg-white/90 backdrop-blur-md text-slate-800 border border-slate-300 text-[10px] font-mono font-bold shadow-xs"
+                          className="px-2 py-0.5 rounded-md bg-white/90 backdrop-blur-md text-slate-800 border border-slate-300 text-[10px] font-sans font-bold shadow-xs"
                         >
                           {a}
                         </span>
@@ -558,12 +558,12 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                             }}
                           />
                         ) : null}
-                        <div className={`${c.logoUrl && !c.logoUrl.endsWith('logo.png') ? 'hidden' : 'flex'} w-full h-full items-center justify-center font-mono text-xs font-bold text-slate-900`}>
+                        <div className={`${c.logoUrl && !c.logoUrl.endsWith('logo.png') ? 'hidden' : 'flex'} w-full h-full items-center justify-center font-sans text-xs font-bold text-slate-900`}>
                           {initials}
                         </div>
                       </div>
 
-                      <span className="text-[10px] sm:text-[11px] font-mono font-bold text-[#8A570A] bg-[#FDCE45]/20 border border-[#D49520]/40 px-2.5 py-1 rounded-xl mt-6 truncate max-w-[165px] sm:max-w-[200px]">
+                      <span className="text-[10px] sm:text-[11px] font-sans font-bold text-[#8A570A] bg-[#FDCE45]/20 border border-[#D49520]/40 px-2.5 py-1 rounded-xl mt-6 truncate max-w-[165px] sm:max-w-[200px]">
                         {c.programs || 'MBA, PGDM'}
                       </span>
                     </div>
@@ -577,7 +577,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                     </h3>
 
                     {/* Location */}
-                    <div className="flex items-center gap-1 text-xs text-slate-500 mt-1 mb-3 font-mono">
+                    <div className="flex items-center gap-1 text-xs text-slate-500 mt-1 mb-3 font-sans">
                       <MapPin className="w-3.5 h-3.5 text-[#D49520]" />
                       <span>{c.location}</span>
                     </div>
@@ -587,7 +587,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                       
                       {/* Placement Velocity Bar */}
                       <div className="space-y-1">
-                        <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] sm:text-xs font-mono">
+                        <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] sm:text-xs font-sans">
                           <span className="text-slate-600">Avg CTC: <strong className="text-slate-900">{c.avgPackage || 'N/A'}</strong></span>
                           <span className="text-[#B87A14] font-bold">Peak: {c.highestPackage || 'N/A'}</span>
                         </div>
@@ -598,8 +598,8 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
 
                       {/* Course Fee Tier */}
                       <div className="pt-2 border-t border-slate-200 flex items-center justify-between text-xs">
-                        <span className="text-slate-500 font-mono text-[11px]">Total Course Fee:</span>
-                        <span className="font-mono font-bold text-slate-900 bg-white border border-slate-200 px-2.5 py-0.5 rounded-lg shadow-2xs">
+                        <span className="text-slate-500 font-sans text-[11px]">Total Course Fee:</span>
+                        <span className="font-sans font-bold text-slate-900 bg-white border border-slate-200 px-2.5 py-0.5 rounded-lg shadow-2xs">
                           {c.fee || 'N/A'}
                         </span>
                       </div>
@@ -662,7 +662,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                   <button
                     type="button"
                     onClick={() => toggleCompare(c)}
-                    className={`absolute top-2 left-2 z-20 px-2.5 py-1 rounded-lg text-[10px] font-bold font-mono tracking-wide flex items-center gap-1.5 cursor-pointer shadow-md ${
+                    className={`absolute top-2 left-2 z-20 px-2.5 py-1 rounded-lg text-[10px] font-bold font-sans tracking-wide flex items-center gap-1.5 cursor-pointer shadow-md ${
                       isCompared 
                         ? 'bg-[#FDCE45] text-slate-950 font-extrabold ring-1 ring-[#FDCE45]' 
                         : 'bg-white/90 backdrop-blur-md text-slate-800 border border-slate-300 hover:border-[#D49520]'
@@ -679,7 +679,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
 
                 {/* Details */}
                 <div className="flex-1 space-y-2">
-                  <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-sans">
                     <span className="flex items-center gap-1 text-slate-700 bg-slate-100 px-2 py-0.5 rounded border border-slate-200">
                       <MapPin className="w-3 h-3 text-[#D49520]" />
                       {c.location}
@@ -703,16 +703,16 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
 
                   <div className="grid grid-cols-3 gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-200 text-center max-w-xl">
                     <div>
-                      <div className="text-[10px] font-mono text-slate-500 uppercase">Avg CTC</div>
-                      <div className="text-xs font-bold text-emerald-700 mt-0.5 font-mono">{c.avgPackage || 'N/A'}</div>
+                      <div className="text-[10px] font-sans text-slate-500 uppercase">Avg CTC</div>
+                      <div className="text-xs font-bold text-emerald-700 mt-0.5 font-sans">{c.avgPackage || 'N/A'}</div>
                     </div>
                     <div className="border-x border-slate-200">
-                      <div className="text-[10px] font-mono text-slate-500 uppercase">Peak Package</div>
-                      <div className="text-xs font-bold text-[#B87A14] mt-0.5 font-mono">{c.highestPackage || 'N/A'}</div>
+                      <div className="text-[10px] font-sans text-slate-500 uppercase">Peak Package</div>
+                      <div className="text-xs font-bold text-[#B87A14] mt-0.5 font-sans">{c.highestPackage || 'N/A'}</div>
                     </div>
                     <div>
-                      <div className="text-[10px] font-mono text-slate-500 uppercase">Total Fee</div>
-                      <div className="text-xs font-bold text-slate-900 mt-0.5 font-mono">{c.fee || 'N/A'}</div>
+                      <div className="text-[10px] font-sans text-slate-500 uppercase">Total Fee</div>
+                      <div className="text-xs font-bold text-slate-900 mt-0.5 font-sans">{c.fee || 'N/A'}</div>
                     </div>
                   </div>
                 </div>
@@ -753,7 +753,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
       {/* 3.5 PAGINATION CONTROLS (10 COLLEGES PER PAGE) */}
       {filteredColleges.length > 0 && totalPages > 1 && (
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 sm:p-5 rounded-3xl bg-white border border-slate-300 shadow-md">
-          <div className="text-xs font-mono font-medium text-slate-600 text-center sm:text-left">
+          <div className="text-xs font-sans font-medium text-slate-600 text-center sm:text-left">
             Showing <strong className="text-slate-900">{startIndex + 1}</strong> - <strong className="text-slate-900">{Math.min(startIndex + ITEMS_PER_PAGE, filteredColleges.length)}</strong> of <strong className="text-slate-900">{filteredColleges.length}</strong> Business Schools
           </div>
 
@@ -767,7 +767,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                 }
               }}
               disabled={currentPage === 1}
-              className={`px-2.5 sm:px-3 py-2 rounded-xl text-xs font-mono font-bold flex items-center gap-1 transition-all cursor-pointer border ${
+              className={`px-2.5 sm:px-3 py-2 rounded-xl text-xs font-sans font-bold flex items-center gap-1 transition-all cursor-pointer border ${
                 currentPage === 1
                   ? 'bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed opacity-60'
                   : 'bg-white hover:bg-slate-100 text-slate-800 border-slate-300 shadow-xs'
@@ -800,7 +800,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                       setCurrentPage(page);
                       window.scrollTo({ top: 380, behavior: 'smooth' });
                     }}
-                    className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl text-xs font-mono font-bold transition-all cursor-pointer border ${
+                    className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl text-xs font-sans font-bold transition-all cursor-pointer border ${
                       currentPage === page
                         ? 'bg-[#FDCE45] text-slate-950 font-extrabold border-[#D49520] shadow-sm'
                         : 'bg-white hover:bg-slate-100 text-slate-700 border-slate-300'
@@ -821,7 +821,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
                 }
               }}
               disabled={currentPage === totalPages}
-              className={`px-2.5 sm:px-3 py-2 rounded-xl text-xs font-mono font-bold flex items-center gap-1 transition-all cursor-pointer border ${
+              className={`px-2.5 sm:px-3 py-2 rounded-xl text-xs font-sans font-bold flex items-center gap-1 transition-all cursor-pointer border ${
                 currentPage === totalPages
                   ? 'bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed opacity-60'
                   : 'bg-white hover:bg-slate-100 text-slate-800 border-slate-300 shadow-xs'
@@ -839,7 +839,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
       {compareList.length > 0 && (
         <div className="fixed bottom-20 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-white/95 backdrop-blur-2xl text-slate-900 px-3.5 sm:px-6 py-3 sm:py-4 rounded-2xl sm:rounded-3xl shadow-[0_20px_60px_rgba(0,0,0,0.18)] border border-slate-300 flex flex-wrap items-center gap-2.5 sm:gap-4 max-w-4xl w-[94vw] animate-in slide-in-from-bottom duration-300">
           <div className="flex items-center gap-2 sm:border-r border-slate-200 sm:pr-4">
-            <span className="font-bold text-xs uppercase tracking-wider text-[#8A570A] font-mono">
+            <span className="font-bold text-xs uppercase tracking-wider text-[#8A570A] font-sans">
               Compare ({compareList.length}/4)
             </span>
           </div>
@@ -870,7 +870,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             </button>
             <button
               onClick={() => setCompareList([])}
-              className="text-slate-500 hover:text-red-600 text-xs font-mono font-semibold px-2 cursor-pointer"
+              className="text-slate-500 hover:text-red-600 text-xs font-sans font-semibold px-2 cursor-pointer"
             >
               Clear All
             </button>
@@ -925,7 +925,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
         <div className="space-y-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="vintage-card rounded-2xl p-6 border border-[#CBD5E1] space-y-4 shadow-sm">
-              <span className="text-xs font-mono uppercase text-slate-500 font-bold">Format 01</span>
+              <span className="text-xs font-sans uppercase text-slate-500 font-bold">Format 01</span>
               <h3 className="font-vintage text-2xl font-bold text-slate-950">2-Year Flagship PGDM/MBA</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Autonomous industry-approved immersion designed for ambitious graduates aiming for Fortune 500 corporate management roles.
@@ -944,7 +944,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
             </div>
 
             <div className="vintage-card rounded-2xl p-6 border border-slate-400 bg-white space-y-4 shadow-md">
-              <span className="text-xs font-mono uppercase text-white bg-slate-900 px-2 py-0.5 rounded font-bold">Format 02 • Recommended</span>
+              <span className="text-xs font-sans uppercase text-white bg-slate-900 px-2 py-0.5 rounded font-bold">Format 02 • Recommended</span>
               <h3 className="font-vintage text-2xl font-bold text-slate-950">Executive PGDM/MBA</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Accelerated 12-15 month hybrid curriculum for working professionals with 2+ years of experience looking to jump into C-suite leadership.
@@ -963,7 +963,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
             </div>
 
             <div className="vintage-card rounded-2xl p-6 border border-[#CBD5E1] space-y-4 shadow-sm">
-              <span className="text-xs font-mono uppercase text-slate-500 font-bold">Format 03</span>
+              <span className="text-xs font-sans uppercase text-slate-500 font-bold">Format 03</span>
               <h3 className="font-vintage text-2xl font-bold text-slate-950">Online & Blended MBA</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 100% flexible digital LMS with live weekend seminars and UGC-DEB entitlements from top-ranked Indian universities.
@@ -994,7 +994,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
             {gdpiModules.map((m, i) => (
               <div key={i} className="vintage-card rounded-2xl p-6 border border-[#CBD5E1] flex flex-col justify-between shadow-xs">
                 <div>
-                  <span className="text-[10px] font-mono text-slate-600 uppercase tracking-wider font-bold bg-[#F1F5F9] px-2 py-0.5 rounded border border-[#CBD5E1]">{m.mode}</span>
+                  <span className="text-[10px] font-sans text-slate-600 uppercase tracking-wider font-bold bg-[#F1F5F9] px-2 py-0.5 rounded border border-[#CBD5E1]">{m.mode}</span>
                   <h3 className="font-vintage text-xl font-bold text-slate-950 mt-2 mb-2">{m.title}</h3>
                   <p className="text-xs text-slate-500 italic mb-4">"{m.tagline}"</p>
                   <ul className="space-y-2 text-xs text-slate-700">
@@ -1057,7 +1057,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
             <div key={issue.id} className="vintage-card rounded-2xl overflow-hidden border border-[#CBD5E1] flex flex-col justify-between shadow-xs">
               <div className="h-48 overflow-hidden relative">
                 <img src={issue.coverImage} alt={issue.title} className="w-full h-full object-cover vintage-image" />
-                <span className="absolute top-3 left-3 bg-white text-black text-[10px] font-mono font-bold px-2.5 py-0.5 rounded shadow-xs">
+                <span className="absolute top-3 left-3 bg-white text-black text-[10px] font-sans font-bold px-2.5 py-0.5 rounded shadow-xs">
                   {issue.edition}
                 </span>
               </div>
@@ -1119,11 +1119,11 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                   <div className="grid grid-cols-2 gap-3 w-full">
                     <div className="p-3 rounded-2xl bg-white border border-slate-200 text-center shadow-2xs">
                       <div className="font-metric text-2xl font-extrabold text-slate-950">20+ Yrs</div>
-                      <div className="text-[10px] font-mono text-slate-500 uppercase font-bold">Excellence</div>
+                      <div className="text-[10px] font-sans text-slate-500 uppercase font-bold">Excellence</div>
                     </div>
                     <div className="p-3 rounded-2xl bg-slate-950 border border-[#FDCE45]/50 text-center shadow-2xs">
                       <div className="font-metric text-2xl font-extrabold text-[#FDCE45]">15,000+</div>
-                      <div className="text-[10px] font-mono text-slate-300 uppercase font-bold">Mentored</div>
+                      <div className="text-[10px] font-sans text-slate-300 uppercase font-bold">Mentored</div>
                     </div>
                   </div>
 
@@ -1156,7 +1156,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                   </div>
 
                   <div className="space-y-3">
-                    <div className="text-xs font-mono uppercase tracking-[0.2em] font-bold text-[#8A570A]">
+                    <div className="text-xs font-sans uppercase tracking-[0.2em] font-bold text-[#8A570A]">
                       ABOUT ME
                     </div>
                     {t.aboutParagraphs?.map((para, i) => (
@@ -1169,7 +1169,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                   {/* Philosophy Block */}
                   {t.philosophy && (
                     <div className="rounded-2xl p-6 bg-gradient-to-br from-slate-950 via-slate-900 to-[#162033] text-white border border-[#D49520]/50 shadow-lg space-y-3">
-                      <div className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#FDCE45] font-bold">
+                      <div className="text-[11px] font-sans uppercase tracking-[0.2em] text-[#FDCE45] font-bold">
                         MY TEACHING PHILOSOPHY
                       </div>
                       <blockquote className="font-editorial italic text-lg sm:text-xl text-[#FDCE45] leading-snug">
@@ -1186,7 +1186,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
 
             {/* All 5 Areas of Expertise Grid */}
             <div className="space-y-4">
-              <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] font-bold text-[#8A570A]">
+              <div className="flex items-center gap-2 text-xs font-sans uppercase tracking-[0.2em] font-bold text-[#8A570A]">
                 <span className="w-6 h-0.5 bg-[#D49520]" />
                 <span>AREAS OF EXPERTISE</span>
               </div>
@@ -1199,7 +1199,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                     }`}
                   >
                     <div className="flex items-center justify-between">
-                      <span className="px-2.5 py-1 rounded-lg bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] font-mono text-xs font-bold">
+                      <span className="px-2.5 py-1 rounded-lg bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] font-sans text-xs font-bold">
                         {area.number} • {area.shortTag}
                       </span>
                     </div>
@@ -1226,7 +1226,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
             {/* Why Learn With Sajal Mitra + Ultimate Objective */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
               <div className="lg:col-span-7 rounded-3xl p-6 sm:p-8 bg-white border border-slate-300 shadow-md space-y-4">
-                <div className="text-xs font-mono uppercase tracking-[0.2em] font-bold text-[#8A570A]">
+                <div className="text-xs font-sans uppercase tracking-[0.2em] font-bold text-[#8A570A]">
                   WHY LEARN WITH SAJAL MITRA?
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1237,7 +1237,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                         idx === t.whyLearn.length - 1 ? 'sm:col-span-2' : ''
                       }`}
                     >
-                      <span className="w-7 h-7 rounded-lg bg-[#FDCE45]/25 border border-[#D49520]/40 text-[#8A570A] font-mono text-xs font-extrabold flex items-center justify-center shrink-0">
+                      <span className="w-7 h-7 rounded-lg bg-[#FDCE45]/25 border border-[#D49520]/40 text-[#8A570A] font-sans text-xs font-extrabold flex items-center justify-center shrink-0">
                         0{idx + 1}
                       </span>
                       <p className="text-xs sm:text-sm font-medium text-slate-800 leading-snug pt-0.5">
@@ -1250,7 +1250,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
 
               <div className="lg:col-span-5 rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-slate-950 via-slate-900 to-[#141F33] text-white border border-[#D49520]/50 shadow-xl flex flex-col justify-between gap-6">
                 <div className="space-y-4">
-                  <div className="text-xs font-mono uppercase tracking-[0.2em] text-[#FDCE45] font-bold">
+                  <div className="text-xs font-sans uppercase tracking-[0.2em] text-[#FDCE45] font-bold">
                     THE ULTIMATE OBJECTIVE
                   </div>
                   <div className="space-y-1 font-vintage text-2xl sm:text-3xl font-extrabold tracking-tight">
@@ -1264,7 +1264,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                 </div>
 
                 <div className="pt-4 border-t border-slate-800 space-y-3">
-                  <div className="text-[11px] font-mono uppercase tracking-[0.2em] font-bold text-[#FDCE45]">
+                  <div className="text-[11px] font-sans uppercase tracking-[0.2em] font-bold text-[#FDCE45]">
                     {t.closingSignature}
                   </div>
                   <button
@@ -1289,7 +1289,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
           {ourPrideSuccess.map((s) => (
             <div key={s.id} className="vintage-card rounded-2xl p-6 border border-[#CBD5E1] flex flex-col justify-between shadow-xs hover:border-[#D49520]/60 transition-all">
               <div>
-                <div className="flex items-center justify-between text-xs font-mono text-slate-600 mb-4">
+                <div className="flex items-center justify-between text-xs font-sans text-slate-600 mb-4">
                   <span className="flex items-center gap-1 font-semibold text-slate-700 bg-[#F1F5F9] px-2.5 py-1 rounded border border-[#CBD5E1] text-[11px]">
                     <MapPin className="w-3 h-3 text-[#D49520]" />
                     {s.location}
@@ -1308,7 +1308,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                   </div>
                 </div>
                 <div className="p-3 rounded-xl bg-[#F8FAFC] border border-[#CBD5E1] text-xs text-slate-600 mb-4">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase font-bold flex items-center justify-between">
+                  <div className="text-[10px] font-sans text-slate-500 uppercase font-bold flex items-center justify-between">
                     <span>Admitted B-School:</span>
                     <span className="text-[9px] text-emerald-800 font-bold bg-emerald-100/70 px-1.5 py-0.5 rounded border border-emerald-300">
                       Verified Convert
@@ -1322,7 +1322,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                   "{s.quote}"
                 </p>
               </div>
-              <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-[10px] font-mono text-slate-500 uppercase font-bold">
+              <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-[10px] font-sans text-slate-500 uppercase font-bold">
                 <span>MBA Vidya Mentee</span>
                 <span className="text-slate-400 font-semibold">{s.location}</span>
               </div>
@@ -1337,17 +1337,36 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
       category: "International Admissions",
       render: () => (
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {globalMbaCountries.map((c, i) => (
+          {globalMbaCountries.map((c, i) => {
+            const flagMap = {
+              USA: '/assets/flags/usa.svg',
+              UK: '/assets/flags/uk.svg',
+              SGP: '/assets/flags/sgp.svg',
+              CAN: '/assets/flags/can.svg',
+              UAE: '/assets/flags/uae.svg'
+            };
+            const flagSrc = c.flagUrl || flagMap[(c.code || '').toUpperCase()] || '/assets/flags/usa.svg';
+            return (
             <div key={i} className="vintage-card rounded-2xl p-6 border border-[#CBD5E1] flex flex-col justify-between shadow-xs">
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <span className="font-mono text-sm font-bold text-slate-950 bg-[#F1F5F9] border border-[#CBD5E1] px-2.5 py-1 rounded">
-                    {c.code}
-                  </span>
-                  <span className="text-[10px] font-mono text-slate-500 uppercase font-semibold">Opening 2027</span>
+                  <div className="inline-flex items-center gap-2.5 bg-[#F8FAFC] border border-[#CBD5E1] pl-1.5 pr-3 py-1 rounded-xl shadow-2xs">
+                    <span className="w-7 h-5 rounded-[4px] overflow-hidden border border-slate-300/80 shadow-2xs shrink-0 flex items-center justify-center bg-white">
+                      <img
+                        src={flagSrc}
+                        alt={`${c.country} flag`}
+                        className="w-full h-full object-cover block"
+                        loading="eager"
+                      />
+                    </span>
+                    <span className="font-sans text-xs font-bold tracking-wider text-slate-950">
+                      {c.code}
+                    </span>
+                  </div>
+                  <span className="text-[10px] font-sans text-slate-500 uppercase font-semibold">Opening 2027</span>
                 </div>
                 <h3 className="font-vintage text-xl font-bold text-slate-950 mb-1">{c.country}</h3>
-                <p className="text-xs text-slate-600 mb-4 font-mono">{c.tag}</p>
+                <p className="text-xs text-slate-600 mb-4 font-sans">{c.tag}</p>
                 <div className="p-3 rounded-xl bg-[#F8FAFC] border border-[#CBD5E1] text-xs space-y-1 mb-4">
                   <div><strong>Top Schools:</strong> {c.topUniversities}</div>
                   <div><strong>Avg CTC:</strong> {c.avgSalary}</div>
@@ -1360,7 +1379,8 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
                 Pre-Register for Intake 2027
               </button>
             </div>
-          ))}
+            );
+          })}
         </div>
       )
     }
@@ -1383,7 +1403,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
           </button>
 
           <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-            <div className="inline-flex flex-wrap items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-slate-300 text-[10.5px] sm:text-[11px] font-mono font-semibold text-slate-800 shadow-2xs">
+            <div className="inline-flex flex-wrap items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-slate-300 text-[10.5px] sm:text-[11px] font-sans font-semibold text-slate-800 shadow-2xs">
               <PhoneCall className="w-3 h-3 text-[#D49520] shrink-0" />
               <span className="hidden sm:inline text-slate-500">HELPLINE:</span>
               <a href={primaryTelHref} className="hover:text-black hover:underline transition-colors whitespace-nowrap">
@@ -1395,7 +1415,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
               </a>
             </div>
 
-            <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider sm:tracking-widest font-semibold px-2.5 py-1 rounded-full text-[#8A570A] bg-[#FDCE45]/20 border border-[#D49520]/40">
+            <span className="text-[10px] sm:text-xs font-sans uppercase tracking-wider sm:tracking-widest font-semibold px-2.5 py-1 rounded-full text-[#8A570A] bg-[#FDCE45]/20 border border-[#D49520]/40">
               MBA VIDYA • {current.category}
             </span>
           </div>
@@ -1404,7 +1424,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
         {/* Subpage Header for non-directory pages */}
         {subpageId !== 'colleges-directory' && (
           <div className="max-w-4xl space-y-3">
-            <span className="text-xs font-mono uppercase tracking-widest font-bold text-slate-600">
+            <span className="text-xs font-sans uppercase tracking-widest font-bold text-slate-600">
               {current.category}
             </span>
             <h1 className="font-vintage text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-950">
@@ -1423,7 +1443,7 @@ export default function SubpageView({ subpageId, onBack, onOpenCounseling, onOpe
 
         {/* Bottom Back Button & Helpline Bar */}
         <div className="pt-10 pb-6 text-center border-t border-slate-300 space-y-4">
-          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-2xl bg-white border border-slate-300 text-xs font-mono text-slate-700 shadow-xs">
+          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-2xl bg-white border border-slate-300 text-xs font-sans text-slate-700 shadow-xs">
             <PhoneCall className="w-3.5 h-3.5 text-[#D49520] shrink-0" />
             <span className="font-bold text-slate-900">ADMISSIONS HELPLINE:</span>
             <a href={primaryTelHref} className="font-bold text-slate-900 hover:text-[#8A570A] hover:underline transition-colors">

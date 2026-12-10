@@ -43,11 +43,11 @@ export default function CollegeCompareModal({
         <div className="p-4 sm:p-6 border-b border-slate-200 bg-slate-50 flex items-center justify-between">
           <div>
             <div className="flex items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-[10px] font-mono uppercase tracking-wider font-bold">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-[10px] font-sans uppercase tracking-wider font-bold">
                 <Sparkles className="w-3 h-3 text-[#D49520]" />
                 INSTITUTIONAL COMPARATIVE MATRIX
               </span>
-              <span className="text-xs font-mono text-slate-500 font-semibold">
+              <span className="text-xs font-sans text-slate-500 font-semibold">
                 {colleges.length} of 4 Colleges Selected
               </span>
             </div>
@@ -70,13 +70,13 @@ export default function CollegeCompareModal({
           <table className="w-full border-collapse min-w-[640px]">
             <thead>
               <tr>
-                <th className="w-48 p-3 text-left text-xs font-mono uppercase tracking-wider text-slate-500 bg-slate-100 rounded-l-xl">
+                <th className="w-48 p-3 text-left text-xs font-sans uppercase tracking-wider text-slate-500 bg-slate-100 rounded-l-xl">
                   Metric
                 </th>
                 {colleges.map((col, idx) => (
                   <th key={idx} className="p-3 text-left w-64 bg-slate-100 last:rounded-r-xl">
                     <div className="flex items-center justify-between mb-2">
-                      <span className="text-[10px] font-mono text-[#8A570A] font-bold uppercase bg-[#FDCE45]/20 px-2 py-0.5 rounded border border-[#D49520]/40">
+                      <span className="text-[10px] font-sans text-[#8A570A] font-bold uppercase bg-[#FDCE45]/20 px-2 py-0.5 rounded border border-[#D49520]/40">
                         College #{idx + 1}
                       </span>
                       {colleges.length > 1 && (
@@ -98,7 +98,7 @@ export default function CollegeCompareModal({
             <tbody className="divide-y divide-slate-200 text-sm">
               {/* College Card Header Row */}
               <tr>
-                <td className="p-3.5 font-bold text-slate-700 text-xs font-mono uppercase bg-slate-50 align-top">
+                <td className="p-3.5 font-bold text-slate-700 text-xs font-sans uppercase bg-slate-50 align-top">
                   Institution
                 </td>
                 {colleges.map((col, idx) => {
@@ -114,7 +114,7 @@ export default function CollegeCompareModal({
                               className="w-full h-full object-cover"
                             />
                           ) : (
-                            <div className="w-full h-full flex items-center justify-center bg-slate-100 text-slate-400 font-mono text-xs">
+                            <div className="w-full h-full flex items-center justify-center bg-slate-100 text-slate-400 font-sans text-xs">
                               Campus View
                             </div>
                           )}
@@ -122,7 +122,7 @@ export default function CollegeCompareModal({
                             {col.logoUrl && !col.logoUrl.endsWith('logo.png') ? (
                               <img src={col.logoUrl} alt={col.name} className="max-h-full max-w-full object-contain" />
                             ) : (
-                              <span className="font-bold font-mono text-[10px] text-slate-800">{initials}</span>
+                              <span className="font-bold font-sans text-[10px] text-slate-800">{initials}</span>
                             )}
                           </div>
                         </div>
@@ -139,7 +139,7 @@ export default function CollegeCompareModal({
                           >
                             {col.name}
                           </h4>
-                          <p className="text-xs text-slate-500 flex items-center gap-1 mt-1 font-mono">
+                          <p className="text-xs text-slate-500 flex items-center gap-1 mt-1 font-sans">
                             <MapPin className="w-3 h-3 text-[#D49520]" />
                             {col.location}
                           </p>
@@ -152,7 +152,7 @@ export default function CollegeCompareModal({
 
               {/* Programs */}
               <tr>
-                <td className="p-3.5 font-bold text-slate-700 text-xs font-mono uppercase bg-slate-50">
+                <td className="p-3.5 font-bold text-slate-700 text-xs font-sans uppercase bg-slate-50">
                   <div className="flex items-center gap-1.5">
                     <GraduationCap className="w-3.5 h-3.5 text-slate-500" />
                     <span>Programs</span>
@@ -160,7 +160,7 @@ export default function CollegeCompareModal({
                 </td>
                 {colleges.map((col, idx) => (
                   <td key={idx} className="p-3.5">
-                    <span className="inline-block px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 font-bold text-slate-800 text-xs font-mono">
+                    <span className="inline-block px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 font-bold text-slate-800 text-xs font-sans">
                       {col.programs || 'MBA, PGDM'}
                     </span>
                   </td>
@@ -169,7 +169,7 @@ export default function CollegeCompareModal({
 
               {/* Accreditations / Approvals */}
               <tr>
-                <td className="p-3.5 font-bold text-slate-700 text-xs font-mono uppercase bg-slate-50">
+                <td className="p-3.5 font-bold text-slate-700 text-xs font-sans uppercase bg-slate-50">
                   <div className="flex items-center gap-1.5">
                     <Award className="w-3.5 h-3.5 text-slate-500" />
                     <span>Approvals</span>
@@ -197,14 +197,14 @@ export default function CollegeCompareModal({
 
               {/* Total Course Fee */}
               <tr className="bg-amber-50/50">
-                <td className="p-3.5 font-bold text-slate-700 text-xs font-mono uppercase bg-amber-50">
+                <td className="p-3.5 font-bold text-slate-700 text-xs font-sans uppercase bg-amber-50">
                   <div className="flex items-center gap-1.5">
                     <IndianRupee className="w-3.5 h-3.5 text-[#D49520]" />
                     <span>Course Fee</span>
                   </div>
                 </td>
                 {colleges.map((col, idx) => (
-                  <td key={idx} className="p-3.5 font-bold text-slate-900 text-sm font-mono">
+                  <td key={idx} className="p-3.5 font-bold text-slate-900 text-sm font-sans">
                     {col.fee || 'N/A'}
                   </td>
                 ))}
@@ -212,14 +212,14 @@ export default function CollegeCompareModal({
 
               {/* Average Package */}
               <tr>
-                <td className="p-3.5 font-bold text-slate-700 text-xs font-mono uppercase bg-slate-50">
+                <td className="p-3.5 font-bold text-slate-700 text-xs font-sans uppercase bg-slate-50">
                   <div className="flex items-center gap-1.5">
                     <TrendingUp className="w-3.5 h-3.5 text-slate-500" />
                     <span>Average Package</span>
                   </div>
                 </td>
                 {colleges.map((col, idx) => (
-                  <td key={idx} className="p-3.5 font-bold text-emerald-700 text-sm font-mono">
+                  <td key={idx} className="p-3.5 font-bold text-emerald-700 text-sm font-sans">
                     {col.avgPackage || 'N/A'}
                   </td>
                 ))}
@@ -227,14 +227,14 @@ export default function CollegeCompareModal({
 
               {/* Highest Package */}
               <tr className="bg-amber-50/50">
-                <td className="p-3.5 font-bold text-slate-700 text-xs font-mono uppercase bg-amber-50">
+                <td className="p-3.5 font-bold text-slate-700 text-xs font-sans uppercase bg-amber-50">
                   <div className="flex items-center gap-1.5">
                     <Sparkles className="w-3.5 h-3.5 text-[#D49520]" />
                     <span>Highest Package</span>
                   </div>
                 </td>
                 {colleges.map((col, idx) => (
-                  <td key={idx} className="p-3.5 font-bold text-[#B87A14] text-sm font-mono">
+                  <td key={idx} className="p-3.5 font-bold text-[#B87A14] text-sm font-sans">
                     {col.highestPackage || 'N/A'}
                   </td>
                 ))}
@@ -242,7 +242,7 @@ export default function CollegeCompareModal({
 
               {/* Action Buttons Row */}
               <tr>
-                <td className="p-3.5 font-bold text-slate-700 text-xs font-mono uppercase bg-slate-50">
+                <td className="p-3.5 font-bold text-slate-700 text-xs font-sans uppercase bg-slate-50">
                   Actions
                 </td>
                 {colleges.map((col, idx) => (
@@ -285,7 +285,7 @@ export default function CollegeCompareModal({
         </div>
 
         {/* Footer */}
-        <div className="p-4 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-3 text-xs font-mono text-slate-500">
+        <div className="p-4 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-3 text-xs font-sans text-slate-500">
           <span>* Placement figures and fee structures sourced from official 2025-26 institutional audits.</span>
           <button
             onClick={onClose}

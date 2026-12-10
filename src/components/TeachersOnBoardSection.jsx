@@ -55,7 +55,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
            ======================================================== */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="max-w-2xl space-y-3">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-[#D49520]/50 text-[#8A570A] text-[11px] font-mono uppercase tracking-[0.2em] font-bold shadow-2xs">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-[#D49520]/50 text-[#8A570A] text-[11px] font-sans uppercase tracking-[0.2em] font-bold shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#D49520] animate-ping" />
               CHIEF MENTOR ON BOARD • 1-ON-1 GUIDANCE
             </span>
@@ -96,7 +96,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
 
               <div className="relative z-10 space-y-6">
                 {/* Availability & Rating Bar */}
-                <div className="flex items-center justify-between gap-2 text-[11px] font-mono">
+                <div className="flex items-center justify-between gap-2 text-[11px] font-sans">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold">
                     <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                     ACCEPTING MENTEES
@@ -134,7 +134,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                         fontSize="8.8"
                         fontWeight="700"
                         letterSpacing="2.2"
-                        fontFamily="monospace"
+                        fontFamily="Inter, system-ui, sans-serif"
                       >
                         <textPath href="#sajalSealPath" startOffset="0%">
                           • 20 YRS EXCELLENCE • 15,000+ MENTORED
@@ -157,7 +157,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                       {/* Bottom Subtle Editorial Vignette */}
                       <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent pointer-events-none" />
                       <div className="absolute bottom-3.5 left-4 right-4 text-white">
-                        <div className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#FDCE45] font-bold">
+                        <div className="text-[10px] font-sans uppercase tracking-[0.2em] text-[#FDCE45] font-bold">
                           CHIEF MENTOR
                         </div>
                         <div className="font-vintage text-xl font-extrabold tracking-tight text-white">
@@ -173,7 +173,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                       <div className="font-metric text-xl font-extrabold text-slate-950 leading-none">
                         20<span className="text-[#D49520]">+</span> Yrs
                       </div>
-                      <div className="text-[9px] font-mono uppercase tracking-wider text-slate-500 font-bold mt-1">
+                      <div className="text-[9px] font-sans uppercase tracking-wider text-slate-500 font-bold mt-1">
                         Teaching Excellence
                       </div>
                     </div>
@@ -182,7 +182,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                       <div className="font-metric text-xl font-extrabold text-[#FDCE45] leading-none">
                         15,000+
                       </div>
-                      <div className="text-[9px] font-mono uppercase tracking-wider text-slate-300 font-bold mt-1">
+                      <div className="text-[9px] font-sans uppercase tracking-wider text-slate-300 font-bold mt-1">
                         Students Mentored
                       </div>
                     </div>
@@ -208,7 +208,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
 
                 <a
                   href={primaryTelHref}
-                  className="w-full py-2.5 px-4 rounded-xl text-xs font-mono font-bold text-slate-800 bg-white hover:bg-slate-50 border border-[#CBD5E1] hover:border-[#D49520] transition-all flex items-center justify-center gap-2 shadow-2xs"
+                  className="w-full py-2.5 px-4 rounded-xl text-xs font-sans font-bold text-slate-800 bg-white hover:bg-slate-50 border border-[#CBD5E1] hover:border-[#D49520] transition-all flex items-center justify-center gap-2 shadow-2xs"
                 >
                   <PhoneCall className="w-3.5 h-3.5 text-[#D49520]" />
                   <span>Direct Desk: {settings.primaryPhone}</span>
@@ -227,7 +227,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                     <h3 className="font-vintage text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight uppercase">
                       {teacher.name}
                     </h3>
-                    <span className="px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-[10px] font-mono font-bold uppercase tracking-wider">
+                    <span className="px-3 py-1 rounded-full bg-[#FDCE45]/20 border border-[#D49520]/40 text-[#8A570A] text-[10px] font-sans font-bold uppercase tracking-wider">
                       Transforming Potential into Performance
                     </span>
                   </div>
@@ -256,7 +256,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                         key={tab.id}
                         type="button"
                         onClick={() => setActiveTab(tab.id)}
-                        className={`sm:flex-1 px-2.5 sm:px-3.5 py-2 sm:py-2.5 rounded-xl text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all duration-300 cursor-pointer text-center leading-tight ${
+                        className={`sm:flex-1 px-2.5 sm:px-3.5 py-2 sm:py-2.5 rounded-xl text-[10px] sm:text-[11px] font-sans font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all duration-300 cursor-pointer text-center leading-tight ${
                           isActive
                             ? 'bg-slate-950 text-[#FDCE45] shadow-md ring-1 ring-[#FDCE45]/50'
                             : 'text-slate-600 hover:text-slate-950 hover:bg-white/80'
@@ -277,7 +277,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                   {activeTab === 'about' && (
                     <div className="space-y-5">
                       <div className="space-y-3">
-                        <div className="text-[11px] font-mono uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
+                        <div className="text-[11px] font-sans uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
                           <span className="w-5 h-0.5 bg-[#D49520]" />
                           ABOUT ME
                         </div>
@@ -294,7 +294,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                       {/* Signature Teaching Philosophy Spotlight Card */}
                       <div className="relative rounded-2xl p-5 sm:p-6 bg-gradient-to-br from-slate-950 via-slate-900 to-[#162033] text-white border border-[#D49520]/50 shadow-lg overflow-hidden">
                         <div className="absolute -top-4 -right-4 w-24 h-24 bg-[#FDCE45]/10 rounded-full blur-2xl pointer-events-none" />
-                        <div className="flex items-center gap-2 text-[10px] font-mono uppercase tracking-[0.2em] text-[#FDCE45] font-bold mb-2.5">
+                        <div className="flex items-center gap-2 text-[10px] font-sans uppercase tracking-[0.2em] text-[#FDCE45] font-bold mb-2.5">
                           <Quote className="w-3.5 h-3.5 text-[#FDCE45]" />
                           MY TEACHING PHILOSOPHY
                         </div>
@@ -311,7 +311,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                   {/* TAB 2: AREAS OF EXPERTISE (INTERACTIVE 5-DOMAIN EXPLORER) */}
                   {activeTab === 'expertise' && (
                     <div className="space-y-4">
-                      <div className="text-[11px] font-mono uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
+                      <div className="text-[11px] font-sans uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
                         <span className="w-5 h-0.5 bg-[#D49520]" />
                         AREAS OF EXPERTISE — SELECT A DOMAIN
                       </div>
@@ -335,7 +335,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                               }`}
                             >
                               <span
-                                className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 font-mono text-xs font-bold ${
+                                className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 font-sans text-xs font-bold ${
                                   isSelected
                                     ? 'bg-[#FDCE45] text-slate-950'
                                     : 'bg-white border border-slate-200 text-[#8A570A]'
@@ -344,7 +344,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                                 <Icon className="w-4 h-4" />
                               </span>
                               <div className="min-w-0 flex-1">
-                                <div className="text-[10px] font-mono uppercase opacity-70">
+                                <div className="text-[10px] font-sans uppercase opacity-70">
                                   Domain {area.number}
                                 </div>
                                 <div className="text-xs font-bold leading-snug">
@@ -370,7 +370,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                             className="animate-mentor-reveal p-5 rounded-2xl bg-[#F8FAFC] border-2 border-[#D49520]/40 space-y-3 shadow-xs"
                           >
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                              <span className="text-xs font-mono font-bold text-[#8A570A] bg-[#FDCE45]/25 px-2.5 py-0.5 rounded-lg border border-[#D49520]/40">
+                              <span className="text-xs font-sans font-bold text-[#8A570A] bg-[#FDCE45]/25 px-2.5 py-0.5 rounded-lg border border-[#D49520]/40">
                                 {activeArea.number} • {activeArea.shortTag}
                               </span>
                             </div>
@@ -402,7 +402,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                   {/* TAB 3: WHY LEARN WITH SAJAL MITRA? */}
                   {activeTab === 'why' && (
                     <div className="space-y-4">
-                      <div className="text-[11px] font-mono uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
+                      <div className="text-[11px] font-sans uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
                         <span className="w-5 h-0.5 bg-[#D49520]" />
                         WHY LEARN WITH SAJAL MITRA?
                       </div>
@@ -414,7 +414,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                               idx === teacher.whyLearn.length - 1 ? 'sm:col-span-2' : ''
                             }`}
                           >
-                            <span className="w-7 h-7 rounded-xl bg-[#FDCE45]/25 border border-[#D49520]/40 text-[#8A570A] font-mono text-xs font-extrabold flex items-center justify-center shrink-0">
+                            <span className="w-7 h-7 rounded-xl bg-[#FDCE45]/25 border border-[#D49520]/40 text-[#8A570A] font-sans text-xs font-extrabold flex items-center justify-center shrink-0">
                               0{idx + 1}
                             </span>
                             <p className="text-xs sm:text-sm font-medium text-slate-800 leading-snug pt-0.5">
@@ -429,7 +429,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                   {/* TAB 4: THE ULTIMATE OBJECTIVE */}
                   {activeTab === 'objective' && (
                     <div className="space-y-5">
-                      <div className="text-[11px] font-mono uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
+                      <div className="text-[11px] font-sans uppercase tracking-[0.2em] font-bold text-[#8A570A] flex items-center gap-2">
                         <span className="w-5 h-0.5 bg-[#D49520]" />
                         THE ULTIMATE OBJECTIVE
                       </div>
@@ -454,7 +454,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                         </p>
 
                         <div className="pt-3 border-t border-slate-800">
-                          <span className="text-[11px] font-mono uppercase tracking-[0.22em] font-bold text-[#FDCE45]">
+                          <span className="text-[11px] font-sans uppercase tracking-[0.22em] font-bold text-[#FDCE45]">
                             {teacher.closingSignature}
                           </span>
                         </div>
@@ -465,7 +465,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
               </div>
 
               {/* Bottom Signature Strip inside Right Panel */}
-              <div className="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-[11px] font-mono">
+              <div className="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-[11px] font-sans">
                 <span className="font-bold text-slate-900 tracking-wider uppercase">
                   {teacher.closingSignature}
                 </span>
@@ -516,7 +516,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                     <Icon className="w-4 h-4" />
                   </span>
                   <span
-                    className={`font-mono text-xs font-extrabold ${
+                    className={`font-sans text-xs font-extrabold ${
                       isHighlighted ? 'text-[#FDCE45]' : 'text-slate-400 group-hover:text-[#D49520]'
                     }`}
                   >
@@ -526,7 +526,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
                 <div>
                   <div className="text-xs font-bold leading-snug">{area.title}</div>
                   <div
-                    className={`text-[10px] font-mono mt-1 ${
+                    className={`text-[10px] font-sans mt-1 ${
                       isHighlighted ? 'text-slate-300' : 'text-slate-500'
                     }`}
                   >
@@ -549,7 +549,7 @@ export default function TeachersOnBoardSection({ onOpenCounseling, onNavigateSub
             <span className="text-[#FDCE45]">•</span>
             <span className="text-white animate-kinetic-3">Perform Better.</span>
           </div>
-          <span className="text-[11px] font-mono uppercase tracking-[0.18em] text-slate-300 font-semibold text-center sm:text-right">
+          <span className="text-[11px] font-sans uppercase tracking-[0.18em] text-slate-300 font-semibold text-center sm:text-right">
             {teacher.closingSignature}
           </span>
         </div>

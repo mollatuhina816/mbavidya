@@ -37,7 +37,7 @@ export default function Navbar({ onOpenCounseling, onNavigateSubpage }) {
       {/* Top Ticker Bar in Slate Silver with Logo Gold Accents */}
       <div className="bg-[#DFE3E8] border-b border-[#CBD5E1] text-xs py-1.5 px-3 sm:px-4 text-center">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 text-slate-700">
-          <div className="hidden md:flex items-center gap-2 text-[11px] font-mono">
+          <div className="hidden md:flex items-center gap-2 text-[11px] font-sans">
             <span className="w-2 h-2 rounded-full bg-[#FDCE45] shadow-[0_0_8px_#FDCE45] animate-pulse"></span>
             <span className="text-slate-900 uppercase tracking-wider font-bold">ADMISSIONS 2026-27</span>
             <span className="text-slate-400">•</span>
@@ -46,7 +46,7 @@ export default function Navbar({ onOpenCounseling, onNavigateSubpage }) {
             </span>
           </div>
 
-          <div className="w-full md:w-auto flex flex-wrap items-center justify-center md:justify-end gap-x-2 gap-y-0.5 text-[10px] sm:text-[11px] font-mono">
+          <div className="w-full md:w-auto flex flex-wrap items-center justify-center md:justify-end gap-x-2 gap-y-0.5 text-[10px] sm:text-[11px] font-sans">
             <div className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 text-slate-800 font-semibold">
               <PhoneCall className="w-3 h-3 text-[#D49520] shrink-0" />
               <span className="hidden xs:inline">HELPLINE:</span>
@@ -163,13 +163,13 @@ export default function Navbar({ onOpenCounseling, onNavigateSubpage }) {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 <a
                   href={primaryTelHref}
-                  className="py-2.5 px-2 rounded-xl text-center text-[11px] font-mono font-semibold text-slate-800 bg-white border border-[#CBD5E1] hover:border-[#D49520]"
+                  className="py-2.5 px-2 rounded-xl text-center text-[11px] font-sans font-semibold text-slate-800 bg-white border border-[#CBD5E1] hover:border-[#D49520]"
                 >
                   {settings.primaryPhone}
                 </a>
                 <a
                   href={secondaryTelHref}
-                  className="py-2.5 px-2 rounded-xl text-center text-[11px] font-mono font-semibold text-slate-800 bg-white border border-[#CBD5E1] hover:border-[#D49520]"
+                  className="py-2.5 px-2 rounded-xl text-center text-[11px] font-sans font-semibold text-slate-800 bg-white border border-[#CBD5E1] hover:border-[#D49520]"
                 >
                   {settings.secondaryPhone}
                 </a>

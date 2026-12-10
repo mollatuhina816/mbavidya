@@ -70,7 +70,7 @@ export default function CollegeExplorer({
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl space-y-3">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/15 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-mono uppercase tracking-[0.2em] font-bold">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/15 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-sans uppercase tracking-[0.2em] font-bold">
               <Sparkles className="w-3 h-3 text-[#D49520]" />
               ACADEMIC REPOSITORY • {collegesData.length}+ INSTITUTES
             </span>
@@ -132,7 +132,7 @@ export default function CollegeExplorer({
 
           {/* Quick City Pills */}
           <div className="pt-2 border-t border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2 text-xs">
-            <div className="flex items-center gap-1.5 overflow-x-auto max-w-full pb-1 sm:pb-0 font-mono text-[11px]">
+            <div className="flex items-center gap-1.5 overflow-x-auto max-w-full pb-1 sm:pb-0 font-sans text-[11px]">
               <span className="text-slate-500 uppercase mr-1 font-semibold">City:</span>
               {['All', 'Bangalore', 'Pune', 'Kolkata', 'New Delhi', 'Mumbai'].map((loc) => (
                 <button
@@ -149,7 +149,7 @@ export default function CollegeExplorer({
               ))}
             </div>
 
-            <div className="text-[11px] font-mono text-slate-600">
+            <div className="text-[11px] font-sans text-slate-600">
               Showing {previewColleges.length} of {filteredColleges.length} Institutes
             </div>
           </div>
@@ -181,7 +181,7 @@ export default function CollegeExplorer({
 
                 <div className="relative z-10 flex flex-col justify-between h-full">
                   <div>
-                    <div className="flex items-center justify-between text-xs font-mono text-slate-500 mb-3">
+                    <div className="flex items-center justify-between text-xs font-sans text-slate-500 mb-3">
                       <span className="flex items-center gap-1 text-slate-800 font-semibold bg-white/90 px-2 py-0.5 rounded border border-[#CBD5E1] shadow-xs">
                         <MapPin className="w-3 h-3 text-[#D49520]" /> {college.location || 'India'}
                       </span>
@@ -207,7 +207,7 @@ export default function CollegeExplorer({
                             }}
                           />
                         ) : null}
-                        <div className={`${college.logoUrl && !college.logoUrl.endsWith('logo.png') ? 'hidden' : 'flex'} w-full h-full items-center justify-center font-mono text-xs font-bold text-slate-800`}>
+                        <div className={`${college.logoUrl && !college.logoUrl.endsWith('logo.png') ? 'hidden' : 'flex'} w-full h-full items-center justify-center font-sans text-xs font-bold text-slate-800`}>
                           {initials}
                         </div>
                       </div>
@@ -226,15 +226,15 @@ export default function CollegeExplorer({
 
                     <div className="grid grid-cols-3 gap-2 p-2.5 rounded-xl bg-white/90 backdrop-blur-xs border border-[#CBD5E1] text-center mb-3 shadow-xs">
                       <div>
-                        <div className="text-[10px] font-mono text-slate-500 uppercase">Avg CTC</div>
+                        <div className="text-[10px] font-sans text-slate-500 uppercase">Avg CTC</div>
                         <div className="text-xs font-bold text-slate-950">{college.avgPackage || 'N/A'}</div>
                       </div>
                       <div className="border-x border-slate-300">
-                        <div className="text-[10px] font-mono text-slate-500 uppercase">Highest</div>
+                        <div className="text-[10px] font-sans text-slate-500 uppercase">Highest</div>
                         <div className="text-xs font-bold text-gold-gradient">{college.highestPackage || 'N/A'}</div>
                       </div>
                       <div>
-                        <div className="text-[10px] font-mono text-slate-500 uppercase">Fees</div>
+                        <div className="text-[10px] font-sans text-slate-500 uppercase">Fees</div>
                         <div className="text-xs font-bold text-slate-950">{college.fee || 'N/A'}</div>
                       </div>
                     </div>
@@ -267,7 +267,7 @@ export default function CollegeExplorer({
         {/* Dedicated Subpage Banner */}
         <div className="mt-12 p-6 sm:p-8 rounded-3xl vintage-card border border-[#CBD5E1] flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-lg">
           <div className="space-y-1">
-            <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-slate-600 font-bold">
+            <span className="text-[10px] font-sans uppercase tracking-[0.2em] text-slate-600 font-bold">
               EXPANDED INSTITUTIONAL REPOSITORY
             </span>
             <h3 className="font-vintage text-xl sm:text-2xl font-bold text-slate-950">

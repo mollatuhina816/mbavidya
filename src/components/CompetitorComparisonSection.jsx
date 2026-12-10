@@ -36,7 +36,7 @@ export default function CompetitorComparisonSection({ onOpenCounseling, onNaviga
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-12">
-          <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-slate-600 font-bold">
+          <span className="text-[11px] font-sans uppercase tracking-[0.2em] text-slate-600 font-bold">
             OBJECTIVE EVALUATION
           </span>
           <h2 className="font-vintage text-3xl sm:text-4xl md:text-5xl font-bold text-slate-950 tracking-tight">
@@ -57,7 +57,7 @@ export default function CompetitorComparisonSection({ onOpenCounseling, onNaviga
                   {row.feature}
                 </div>
                 <div className="p-3 rounded-xl bg-[#FDCE45]/10 border border-[#D49520]/40 space-y-1">
-                  <div className="text-[10px] font-mono uppercase font-bold text-[#8A570A] flex items-center gap-1">
+                  <div className="text-[10px] font-sans uppercase font-bold text-[#8A570A] flex items-center gap-1">
                     <Sparkles className="w-3 h-3 text-[#D49520]" />
                     MBA Vidya (Accredited)
                   </div>
@@ -67,7 +67,7 @@ export default function CompetitorComparisonSection({ onOpenCounseling, onNaviga
                   </div>
                 </div>
                 <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
-                  <div className="text-[10px] font-mono uppercase font-semibold text-slate-500">
+                  <div className="text-[10px] font-sans uppercase font-semibold text-slate-500">
                     Other Portals
                   </div>
                   <div className="flex items-start gap-2 text-xs text-slate-500">
@@ -84,16 +84,16 @@ export default function CompetitorComparisonSection({ onOpenCounseling, onNaviga
             <table className="w-full text-left border-collapse min-w-[680px]">
               <thead>
                 <tr className="border-b border-[#CBD5E1] bg-[#F1F5F9]">
-                  <th className="py-4 px-6 text-xs font-mono uppercase tracking-wider text-slate-600 font-bold w-1/3">
+                  <th className="py-4 px-6 text-xs font-sans uppercase tracking-wider text-slate-600 font-bold w-1/3">
                     Feature & Advantage
                   </th>
-                  <th className="py-4 px-6 text-xs font-mono uppercase tracking-wider text-slate-950 bg-gradient-to-b from-[#FDCE45]/15 via-white to-white border-x-2 border-[#D49520]/60 text-center w-1/3 font-bold">
+                  <th className="py-4 px-6 text-xs font-sans uppercase tracking-wider text-slate-950 bg-gradient-to-b from-[#FDCE45]/15 via-white to-white border-x-2 border-[#D49520]/60 text-center w-1/3 font-bold">
                     <span className="inline-flex items-center gap-1.5 text-slate-950">
                       <Sparkles className="w-3.5 h-3.5 text-[#D49520]" />
                       MBA Vidya (Accredited)
                     </span>
                   </th>
-                  <th className="py-4 px-6 text-xs font-mono uppercase tracking-wider text-slate-500 text-center w-1/3 font-semibold">
+                  <th className="py-4 px-6 text-xs font-sans uppercase tracking-wider text-slate-500 text-center w-1/3 font-semibold">
                   Other Portals
                   </th>
                 </tr>

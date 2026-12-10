@@ -54,7 +54,7 @@ export default function RecruiterMarquee() {
       
       {/* Section Header matching mbabhorti.in 'Only Choose The Best Govt. Approved' */}
       <div className="max-w-7xl mx-auto px-4 mb-5 text-center space-y-1.5">
-        <div className="flex items-center justify-center gap-2 text-[10px] sm:text-[11px] font-mono tracking-[0.2em] uppercase font-bold text-[#8A570A]">
+        <div className="flex items-center justify-center gap-2 text-[10px] sm:text-[11px] font-sans tracking-[0.2em] uppercase font-bold text-[#8A570A]">
           <span className="w-2.5 h-2.5 rounded-full bg-[#FDCE45] shadow-[0_0_10px_#FDCE45] animate-pulse"></span>
           <span>ONLY CHOOSE THE BEST • TRUSTED PARTNERS</span>
         </div>
@@ -63,7 +63,7 @@ export default function RecruiterMarquee() {
           Govt. Approved Indian Universities for MBA
         </h3>
         
-        <p className="text-xs sm:text-sm text-slate-600 font-mono tracking-wider">
+        <p className="text-xs sm:text-sm text-slate-600 font-sans tracking-wider">
           UGC | AICTE | NAAC A+ | AIU | NIRF — Curated & Verified Partner Accreditations
         </p>
       </div>
@@ -100,10 +100,10 @@ export default function RecruiterMarquee() {
                   <CheckCircle2 className="w-4 h-4 text-[#D49520] shrink-0" />
                 </div>
                 
-                <span className="text-[11px] sm:text-xs font-mono text-slate-500 whitespace-nowrap tracking-wider uppercase font-medium">
+                <span className="text-[11px] sm:text-xs font-sans text-slate-500 whitespace-nowrap tracking-wider uppercase font-medium">
                   {partner.tag}
                 </span>
-                <span className="text-[10px] font-mono text-slate-400 whitespace-nowrap hidden sm:inline">
+                <span className="text-[10px] font-sans text-slate-400 whitespace-nowrap hidden sm:inline">
                   {partner.fullName}
                 </span>
               </div>

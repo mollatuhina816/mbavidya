@@ -6,6 +6,14 @@ import {
 } from 'lucide-react';
 import { useSiteData } from '../context/SiteDataContext';
 
+const FLAG_BY_CODE = {
+  USA: '/assets/flags/usa.svg',
+  UK: '/assets/flags/uk.svg',
+  SGP: '/assets/flags/sgp.svg',
+  CAN: '/assets/flags/can.svg',
+  UAE: '/assets/flags/uae.svg'
+};
+
 export default function GlobalMbaSection({ onOpenCounseling, onNavigateSubpage }) {
   const { globalMbaCountries } = useSiteData();
   return (
@@ -15,7 +23,7 @@ export default function GlobalMbaSection({ onOpenCounseling, onNavigateSubpage }
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl space-y-3">
-            <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-slate-600 font-bold">
+            <span className="text-[11px] font-sans uppercase tracking-[0.2em] text-slate-600 font-bold">
               INTERNATIONAL STUDY ABROAD ROADMAP • COMING SOON
             </span>
             <h2 className="font-vintage text-3xl sm:text-4xl md:text-5xl font-bold text-slate-950 tracking-tight">
@@ -44,10 +52,20 @@ export default function GlobalMbaSection({ onOpenCounseling, onNavigateSubpage }
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <span className="font-mono text-sm font-bold text-slate-900 bg-[#F1F5F9] border border-[#CBD5E1] px-2.5 py-1 rounded">
-                    {c.code}
-                  </span>
-                  <span className="text-[10px] font-mono uppercase text-slate-500 font-semibold">
+                  <div className="inline-flex items-center gap-2.5 bg-[#F8FAFC] border border-[#CBD5E1] pl-1.5 pr-3 py-1 rounded-xl shadow-2xs">
+                    <span className="w-7 h-5 rounded-[4px] overflow-hidden border border-slate-300/80 shadow-2xs shrink-0 flex items-center justify-center bg-white">
+                      <img
+                        src={c.flagUrl || FLAG_BY_CODE[(c.code || '').toUpperCase()] || '/assets/flags/usa.svg'}
+                        alt={`${c.country} flag`}
+                        className="w-full h-full object-cover block"
+                        loading="eager"
+                      />
+                    </span>
+                    <span className="font-sans text-xs font-bold tracking-wider text-slate-900">
+                      {c.code}
+                    </span>
+                  </div>
+                  <span className="text-[10px] font-sans uppercase text-slate-500 font-semibold">
                     Target 2027
                   </span>
                 </div>
@@ -55,20 +73,20 @@ export default function GlobalMbaSection({ onOpenCounseling, onNavigateSubpage }
                 <h3 className="font-vintage text-xl font-bold text-slate-950 mb-1 group-hover:text-black transition-colors">
                   {c.country}
                 </h3>
-                <p className="text-xs text-slate-600 mb-4 font-mono font-medium">{c.tag}</p>
+                <p className="text-xs text-slate-600 mb-4 font-sans font-medium">{c.tag}</p>
 
                 <div className="p-3 rounded-xl bg-[#F8FAFC] border border-[#CBD5E1] text-xs space-y-2 mb-4">
                   <div>
-                    <span className="text-[10px] font-mono text-slate-500 uppercase font-bold block">Top B-Schools</span>
+                    <span className="text-[10px] font-sans text-slate-500 uppercase font-bold block">Top B-Schools</span>
                     <span className="text-slate-800 font-medium truncate block mt-0.5">{c.topUniversities}</span>
                   </div>
                   <div className="grid grid-cols-2 gap-2 pt-1 border-t border-[#E2E8F0] text-center">
                     <div>
-                      <div className="text-[9px] font-mono text-slate-500 uppercase font-bold">Duration</div>
+                      <div className="text-[9px] font-sans text-slate-500 uppercase font-bold">Duration</div>
                       <div className="font-bold text-slate-900">{c.duration}</div>
                     </div>
                     <div>
-                      <div className="text-[9px] font-mono text-slate-500 uppercase font-bold">Avg CTC</div>
+                      <div className="text-[9px] font-sans text-slate-500 uppercase font-bold">Avg CTC</div>
                       <div className="font-bold text-slate-900">{c.avgSalary}</div>
                     </div>
                   </div>
@@ -76,7 +94,7 @@ export default function GlobalMbaSection({ onOpenCounseling, onNavigateSubpage }
               </div>
 
               <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs">
-                <span className="text-slate-500 font-mono text-[11px]">{c.status}</span>
+                <span className="text-slate-500 font-sans text-[11px]">{c.status}</span>
                 <button
                   onClick={() => onOpenCounseling({ countryInterest: c.country, source: 'Global MBA Card' })}
                   className="font-bold uppercase tracking-wider text-slate-900 hover:text-black flex items-center gap-1 cursor-pointer"

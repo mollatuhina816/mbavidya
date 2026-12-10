@@ -16,7 +16,7 @@ export default function OurPrideSection({ onOpenCounseling, onNavigateSubpage })
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl space-y-3">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/15 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-mono uppercase tracking-[0.2em] font-bold">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDCE45]/15 border border-[#D49520]/45 text-[#8A570A] text-[11px] font-sans uppercase tracking-[0.2em] font-bold">
               <Trophy className="w-3 h-3 text-[#D49520]" />
               STUDENT OUTCOMES & ADMISSION CONVERTS
             </span>
@@ -46,7 +46,7 @@ export default function OurPrideSection({ onOpenCounseling, onNavigateSubpage })
               className="vintage-card rounded-2xl p-6 border border-[#CBD5E1] hover:border-[#D49520]/60 flex flex-col justify-between group shadow-xs transition-all"
             >
               <div>
-                <div className="flex items-center justify-between text-xs font-mono text-slate-600 mb-4">
+                <div className="flex items-center justify-between text-xs font-sans text-slate-600 mb-4">
                   <span className="flex items-center gap-1 font-semibold text-slate-700 bg-[#F1F5F9] px-2.5 py-1 rounded border border-[#CBD5E1] text-[11px]">
                     <MapPin className="w-3 h-3 text-[#D49520]" />
                     {student.location}
@@ -75,7 +75,7 @@ export default function OurPrideSection({ onOpenCounseling, onNavigateSubpage })
                 </div>
 
                 <div className="p-3 rounded-xl bg-[#F8FAFC] border border-[#CBD5E1] text-xs text-slate-600 mb-4">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase font-bold flex items-center justify-between">
+                  <div className="text-[10px] font-sans text-slate-500 uppercase font-bold flex items-center justify-between">
                     <span>Admitted B-School:</span>
                     <span className="text-[9px] text-emerald-800 font-bold bg-emerald-100/70 px-1.5 py-0.5 rounded border border-emerald-300">
                       Verified Convert
@@ -91,7 +91,7 @@ export default function OurPrideSection({ onOpenCounseling, onNavigateSubpage })
                 </p>
               </div>
 
-              <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-[10px] font-mono text-slate-500 uppercase font-bold">
+              <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-[10px] font-sans text-slate-500 uppercase font-bold">
                 <span>MBA Vidya Mentee</span>
                 <span className="text-slate-400 font-semibold">{student.location}</span>
               </div>
@@ -103,19 +103,19 @@ export default function OurPrideSection({ onOpenCounseling, onNavigateSubpage })
         <div className="vintage-card rounded-2xl p-6 sm:p-8 border border-[#CBD5E1] grid grid-cols-2 lg:grid-cols-4 gap-6 text-center shadow-md">
           <div>
             <div className="font-vintage text-3xl sm:text-4xl font-bold text-slate-950">100%</div>
-            <div className="text-[11px] font-mono text-slate-600 uppercase font-bold mt-1">Verified Convert Assistance</div>
+            <div className="text-[11px] font-sans text-slate-600 uppercase font-bold mt-1">Verified Convert Assistance</div>
           </div>
           <div>
             <div className="font-vintage text-3xl sm:text-4xl font-bold text-slate-800">98.4%</div>
-            <div className="text-[11px] font-mono text-slate-600 uppercase font-bold mt-1">GD/PI Convert Rate</div>
+            <div className="text-[11px] font-sans text-slate-600 uppercase font-bold mt-1">GD/PI Convert Rate</div>
           </div>
           <div>
             <div className="font-vintage text-3xl sm:text-4xl font-bold text-slate-950">64+</div>
-            <div className="text-[11px] font-mono text-slate-600 uppercase font-bold mt-1">Partner B-Schools</div>
+            <div className="text-[11px] font-sans text-slate-600 uppercase font-bold mt-1">Partner B-Schools</div>
           </div>
           <div>
             <div className="font-vintage text-3xl sm:text-4xl font-bold text-slate-800">15,000+</div>
-            <div className="text-[11px] font-mono text-slate-600 uppercase font-bold mt-1">Students Counseled</div>
+            <div className="text-[11px] font-sans text-slate-600 uppercase font-bold mt-1">Students Counseled</div>
           </div>
         </div>
 

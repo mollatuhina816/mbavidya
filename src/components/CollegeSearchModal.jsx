@@ -98,7 +98,7 @@ export default function CollegeSearchModal({
           <div className="flex items-center justify-between gap-3 mb-3">
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-800">
+              <span className="text-xs font-sans font-bold uppercase tracking-wider text-slate-800">
                 LIVE COLLEGE MATCH FINDER • 64+ INDIAN B-SCHOOLS
               </span>
             </div>
@@ -136,7 +136,7 @@ export default function CollegeSearchModal({
           </div>
 
           {/* Quick Filter Tabs */}
-          <div className="flex items-center gap-1.5 overflow-x-auto pt-3 text-[11px] font-mono no-scrollbar">
+          <div className="flex items-center gap-1.5 overflow-x-auto pt-3 text-[11px] font-sans no-scrollbar">
             <span className="text-slate-400 font-bold shrink-0 flex items-center gap-1">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D49520]"></span>
               FILTER:
@@ -161,7 +161,7 @@ export default function CollegeSearchModal({
         {/* ========================================================
             MATCHED RESULTS COUNT STRIP
            ======================================================== */}
-        <div className="px-4 sm:px-6 py-2.5 bg-slate-100 border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-1.5 text-xs font-mono text-slate-600">
+        <div className="px-4 sm:px-6 py-2.5 bg-slate-100 border-b border-[#E2E8F0] flex flex-wrap items-center justify-between gap-1.5 text-xs font-sans text-slate-600">
           <span>
             {matchedColleges.length > 0 ? (
               <>Showing <strong>{matchedColleges.length}</strong> institutions matching {searchTerm ? `"${searchTerm}"` : 'all'}</>
@@ -198,15 +198,15 @@ export default function CollegeSearchModal({
 
                   <div className="space-y-1">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-[10px] font-mono font-bold uppercase">
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 text-[10px] font-sans font-bold uppercase">
                         {college.location}
                       </span>
                       {college.affiliations && college.affiliations.map((aff, i) => (
-                        <span key={i} className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 text-[10px] font-mono font-bold uppercase">
+                        <span key={i} className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 text-[10px] font-sans font-bold uppercase">
                           {aff}
                         </span>
                       ))}
-                      <span className="px-2 py-0.5 rounded-md bg-gradient-to-r from-amber-500/15 via-[#FDCE45]/20 to-amber-500/15 text-[#8A570A] border border-[#D49520]/45 text-[10px] font-mono font-bold uppercase flex items-center gap-1 shadow-2xs">
+                      <span className="px-2 py-0.5 rounded-md bg-gradient-to-r from-amber-500/15 via-[#FDCE45]/20 to-amber-500/15 text-[#8A570A] border border-[#D49520]/45 text-[10px] font-sans font-bold uppercase flex items-center gap-1 shadow-2xs">
                         <Sparkles className="w-2.5 h-2.5 text-[#D49520]" />
                         50% Form Voucher
                       </span>
@@ -225,7 +225,7 @@ export default function CollegeSearchModal({
                 {/* Key CTC & Action Pill */}
                 <div className="flex items-center gap-4 shrink-0 w-full sm:w-auto justify-between sm:justify-end border-t sm:border-t-0 pt-2 sm:pt-0">
                   <div className="text-left sm:text-right">
-                    <div className="text-[10px] font-mono text-slate-500 uppercase">Highest CTC</div>
+                    <div className="text-[10px] font-sans text-slate-500 uppercase">Highest CTC</div>
                     <div className="text-sm font-metric font-extrabold text-slate-950 tracking-tight">
                       {college.highestPackage || '₹17.60 LPA'}
                     </div>
@@ -272,7 +272,7 @@ export default function CollegeSearchModal({
             <Sparkles className="w-3.5 h-3.5 text-amber-500" />
             <span>Need help choosing? Connect with our Senior Deans for free 1-on-1 counseling.</span>
           </div>
-          <div className="flex flex-wrap items-center gap-1.5 font-bold font-mono text-[11px] text-slate-950">
+          <div className="flex flex-wrap items-center gap-1.5 font-bold font-sans text-[11px] text-slate-950">
             <span>HELPLINE:</span>
             <a href={primaryTelHref} className="hover:text-[#8A570A] hover:underline">
               {settings.primaryPhone}

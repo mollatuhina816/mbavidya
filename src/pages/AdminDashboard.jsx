@@ -212,7 +212,7 @@ export default function AdminDashboard() {
 
   if (!authChecked) {
     return (
-      <div className="min-h-screen bg-[#E2E8F0] flex items-center justify-center font-mono text-sm text-slate-600">
+      <div className="min-h-screen bg-[#E2E8F0] flex items-center justify-center font-sans text-sm text-slate-600">
         Loading MBA Vidya Admin CMS...
       </div>
     );
@@ -229,7 +229,7 @@ export default function AdminDashboard() {
             <h1 className="font-vintage text-2xl font-extrabold text-slate-950">
               MBA Vidya Dynamic CMS
             </h1>
-            <p className="text-xs text-slate-500 font-mono">
+            <p className="text-xs text-slate-500 font-sans">
               Sign in to manage Colleges, /iem Page, Teachers, Stories & Leads
             </p>
           </div>
@@ -242,7 +242,7 @@ export default function AdminDashboard() {
 
           <form onSubmit={handleLogin} className="space-y-4">
             <div>
-              <label className="text-[11px] font-mono font-bold uppercase text-slate-600 block mb-1">
+              <label className="text-[11px] font-sans font-bold uppercase text-slate-600 block mb-1">
                 Username
               </label>
               <input
@@ -254,7 +254,7 @@ export default function AdminDashboard() {
               />
             </div>
             <div>
-              <label className="text-[11px] font-mono font-bold uppercase text-slate-600 block mb-1">
+              <label className="text-[11px] font-sans font-bold uppercase text-slate-600 block mb-1">
                 Password
               </label>
               <input
@@ -278,7 +278,7 @@ export default function AdminDashboard() {
             <Link to="/" className="text-slate-600 hover:text-black font-semibold flex items-center gap-1">
               <ArrowLeft className="w-3.5 h-3.5" /> Back to Site
             </Link>
-            <span className="text-[10px] font-mono text-slate-400">Default: admin / mbavidya2026</span>
+            <span className="text-[10px] font-sans text-slate-400">Default: admin / mbavidya2026</span>
           </div>
         </div>
       </div>
@@ -308,7 +308,7 @@ export default function AdminDashboard() {
               <h1 className="font-vintage text-xl font-extrabold text-slate-950">
                 MBA Vidya Dynamic Admin CMS
               </h1>
-              <p className="text-xs font-mono text-slate-500">
+              <p className="text-xs font-sans text-slate-500">
                 Live SQLite Backend • Instant Real-Time Updates Across All Pages
               </p>
             </div>
@@ -362,7 +362,7 @@ export default function AdminDashboard() {
               <button
                 key={t.id}
                 onClick={() => setActiveTab(t.id)}
-                className={`px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl text-xs font-mono font-bold flex items-center gap-2 transition-all cursor-pointer whitespace-nowrap shrink-0 ${
+                className={`px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl text-xs font-sans font-bold flex items-center gap-2 transition-all cursor-pointer whitespace-nowrap shrink-0 ${
                   active
                     ? 'bg-slate-950 text-[#FDCE45] shadow-sm'
                     : 'text-slate-700 hover:bg-slate-100'
@@ -401,7 +401,7 @@ export default function AdminDashboard() {
               <div className="overflow-x-auto -mx-2 sm:mx-0 px-2 sm:px-0">
                 <table className="w-full min-w-[680px] text-xs text-left border-collapse">
                   <thead>
-                    <tr className="bg-slate-100 text-slate-600 font-mono uppercase text-[10px]">
+                    <tr className="bg-slate-100 text-slate-600 font-sans uppercase text-[10px]">
                       <th className="p-3 rounded-l-xl">Student</th>
                       <th className="p-3">Contact</th>
                       <th className="p-3">Interest / Program</th>
@@ -415,9 +415,9 @@ export default function AdminDashboard() {
                       <tr key={l.id} className="hover:bg-slate-50">
                         <td className="p-3 font-bold text-slate-900">
                           {l.fullName}
-                          <div className="text-[10px] font-mono text-slate-400">{l.location || 'N/A'}</div>
+                          <div className="text-[10px] font-sans text-slate-400">{l.location || 'N/A'}</div>
                         </td>
-                        <td className="p-3 font-mono">
+                        <td className="p-3 font-sans">
                           <div className="font-semibold text-slate-800">{l.phone}</div>
                           <div className="text-slate-500">{l.email}</div>
                         </td>
@@ -425,7 +425,7 @@ export default function AdminDashboard() {
                           <div className="font-semibold text-slate-900">{l.collegeInterest || l.program || 'General'}</div>
                           <div className="text-slate-500">{l.specialization || l.teacherInterest || ''}</div>
                         </td>
-                        <td className="p-3 font-mono">
+                        <td className="p-3 font-sans">
                           <span className="px-2 py-0.5 rounded bg-slate-100 border border-slate-200 text-[10px] font-bold">
                             {l.sourcePage}
                           </span>
@@ -577,7 +577,7 @@ export default function AdminDashboard() {
                   <div key={c.id} className="py-3 flex flex-wrap items-center justify-between gap-3">
                     <div>
                       <div className="font-bold text-slate-900">{c.name}</div>
-                      <div className="text-slate-500 font-mono">
+                      <div className="text-slate-500 font-sans">
                         {c.location} • {c.programs} • Fee: {c.fee} • Avg: {c.avgPackage}
                       </div>
                     </div>
@@ -636,7 +636,7 @@ export default function AdminDashboard() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Admission Session</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Admission Session</label>
                 <input
                   value={iemDraft.session || ''}
                   onChange={(e) => setIemDraft({ ...iemDraft, session: e.target.value })}
@@ -644,7 +644,7 @@ export default function AdminDashboard() {
                 />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Hero Badge Text</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Hero Badge Text</label>
                 <input
                   value={iemDraft.hero.badgeText || ''}
                   onChange={(e) =>
@@ -654,7 +654,7 @@ export default function AdminDashboard() {
                 />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Form Title</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Form Title</label>
                 <input
                   value={iemDraft.hero.formTitle || ''}
                   onChange={(e) =>
@@ -664,7 +664,7 @@ export default function AdminDashboard() {
                 />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Brochure Button Text</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Brochure Button Text</label>
                 <input
                   value={iemDraft.hero.brochureBtnText || ''}
                   onChange={(e) =>
@@ -674,7 +674,7 @@ export default function AdminDashboard() {
                 />
               </div>
               <div className="md:col-span-2">
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Hero Subtitle</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Hero Subtitle</label>
                 <textarea
                   rows={2}
                   value={iemDraft.hero.subtitle || ''}
@@ -685,7 +685,7 @@ export default function AdminDashboard() {
                 />
               </div>
               <div className="md:col-span-2">
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Footer Text</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Footer Text</label>
                 <input
                   value={iemDraft.footerText || ''}
                   onChange={(e) => setIemDraft({ ...iemDraft, footerText: e.target.value })}
@@ -719,7 +719,7 @@ export default function AdminDashboard() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Name</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Name</label>
                 <input
                   value={teacherDraft.name || ''}
                   onChange={(e) => setTeacherDraft({ ...teacherDraft, name: e.target.value })}
@@ -727,7 +727,7 @@ export default function AdminDashboard() {
                 />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Closing Signature</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Closing Signature</label>
                 <input
                   value={teacherDraft.closingSignature || ''}
                   onChange={(e) => setTeacherDraft({ ...teacherDraft, closingSignature: e.target.value })}
@@ -735,7 +735,7 @@ export default function AdminDashboard() {
                 />
               </div>
               <div className="md:col-span-2">
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Teaching Philosophy Quote</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Teaching Philosophy Quote</label>
                 <textarea
                   rows={2}
                   value={teacherDraft.philosophy?.quote || ''}
@@ -881,28 +881,40 @@ export default function AdminDashboard() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Primary Helpline Phone</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Primary Helpline Phone</label>
                 <input value={settingsDraft.primaryPhone || ''} onChange={(e) => setSettingsDraft({ ...settingsDraft, primaryPhone: e.target.value })} className="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300" />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Secondary Helpline Phone</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Secondary Helpline Phone</label>
                 <input value={settingsDraft.secondaryPhone || ''} onChange={(e) => setSettingsDraft({ ...settingsDraft, secondaryPhone: e.target.value })} className="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300" />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">WhatsApp Number (digits only)</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">WhatsApp Number (digits only)</label>
                 <input value={settingsDraft.whatsappNumber || ''} onChange={(e) => setSettingsDraft({ ...settingsDraft, whatsappNumber: e.target.value })} className="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300" />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">YouTube Shorts Video ID</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">YouTube Shorts Video ID</label>
                 <input value={settingsDraft.shortsVideoId || ''} onChange={(e) => setSettingsDraft({ ...settingsDraft, shortsVideoId: e.target.value })} className="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300" />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Admission Cycle</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Admission Cycle</label>
                 <input value={settingsDraft.admissionCycle || ''} onChange={(e) => setSettingsDraft({ ...settingsDraft, admissionCycle: e.target.value })} className="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300" />
               </div>
               <div>
-                <label className="font-mono font-bold uppercase text-slate-500 block mb-1">Admissions Email</label>
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">Admissions Email</label>
                 <input value={settingsDraft.email || ''} onChange={(e) => setSettingsDraft({ ...settingsDraft, email: e.target.value })} className="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300" />
+              </div>
+              <div className="md:col-span-2">
+                <label className="font-sans font-bold uppercase text-slate-500 block mb-1">
+                  Razorpay Payment Page URL (₹1,000 Counsellor Application)
+                </label>
+                <input
+                  type="url"
+                  placeholder="https://rzp.io/rzp/your-payment-page-link"
+                  value={settingsDraft.razorpayPaymentUrl || ''}
+                  onChange={(e) => setSettingsDraft({ ...settingsDraft, razorpayPaymentUrl: e.target.value })}
+                  className="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300"
+                />
               </div>
             </div>
           </div>

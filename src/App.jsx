@@ -3,6 +3,9 @@ import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-route
 import { SiteDataProvider } from './context/SiteDataContext';
 import HomePage from './pages/HomePage';
 import IemLandingPage from './pages/IemLandingPage';
+import BibsLandingPage from './pages/BibsLandingPage';
+import EiilmLandingPage from './pages/EiilmLandingPage';
+import CounsellorApplicationPage from './pages/CounsellorApplicationPage';
 import ThankYouPage from './pages/ThankYouPage';
 import AdminDashboard from './pages/AdminDashboard';
 import IntroSplash from './components/IntroSplash';
@@ -27,6 +30,12 @@ function AppShell() {
         <Route path="/" element={<HomePage />} />
         <Route path="/iem" element={<IemLandingPage />} />
         <Route path="/iem/" element={<IemLandingPage />} />
+        <Route path="/bibs" element={<BibsLandingPage />} />
+        <Route path="/bibs/" element={<BibsLandingPage />} />
+        <Route path="/eiilm" element={<EiilmLandingPage />} />
+        <Route path="/eiilm/" element={<EiilmLandingPage />} />
+        <Route path="/counsellor-application" element={<CounsellorApplicationPage />} />
+        <Route path="/counsellor-application/" element={<CounsellorApplicationPage />} />
         <Route path="/thank-you" element={<ThankYouPage />} />
         <Route path="/admin" element={<AdminDashboard />} />
 

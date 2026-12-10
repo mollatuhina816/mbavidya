@@ -110,7 +110,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
             <span>Return to Colleges Directory & Search</span>
           </button>
 
-          <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-[10.5px] sm:text-[11px] font-mono text-slate-600">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-[10.5px] sm:text-[11px] font-sans text-slate-600">
             <div className="inline-flex flex-wrap items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-[#CBD5E1] text-slate-800 font-semibold shadow-2xs">
               <PhoneCall className="w-3 h-3 text-[#D49520] shrink-0" />
               <a href={primaryTelHref} className="hover:text-black hover:underline transition-colors whitespace-nowrap">
@@ -147,15 +147,15 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
 
               <div className="space-y-1.5 min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                  <span className="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-300 text-[10px] font-mono font-bold text-slate-800 uppercase">
+                  <span className="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-300 text-[10px] font-sans font-bold text-slate-800 uppercase">
                     {college.location}
                   </span>
                   {college.affiliations && college.affiliations.map((aff, i) => (
-                    <span key={i} className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-[10px] font-mono font-bold text-emerald-800 uppercase">
+                    <span key={i} className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-[10px] font-sans font-bold text-emerald-800 uppercase">
                       {aff} APPROVED
                     </span>
                   ))}
-                  <span className="px-2.5 py-0.5 rounded-full bg-gradient-to-r from-amber-500/15 via-[#FDCE45]/20 to-amber-500/15 border border-[#D49520]/60 text-[10px] font-mono font-bold text-[#8A570A] uppercase flex items-center gap-1 shadow-2xs">
+                  <span className="px-2.5 py-0.5 rounded-full bg-gradient-to-r from-amber-500/15 via-[#FDCE45]/20 to-amber-500/15 border border-[#D49520]/60 text-[10px] font-sans font-bold text-[#8A570A] uppercase flex items-center gap-1 shadow-2xs">
                     <Sparkles className="w-2.5 h-2.5 text-[#D49520]" />
                     50% FORM SUBSIDY
                   </span>
@@ -213,7 +213,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
            ======================================================== */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="vintage-card rounded-2xl p-4 border border-[#CBD5E1] shadow-sm bg-white">
-            <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">Highest Placement CTC</div>
+            <div className="text-[10px] font-sans text-slate-500 uppercase tracking-wider">Highest Placement CTC</div>
             <div className="text-xl sm:text-2xl font-metric font-extrabold text-gold-gradient mt-1 tracking-tight">
               {college.highestPackage || '₹18,00,000/-'}
             </div>
@@ -223,21 +223,21 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
           </div>
 
           <div className="vintage-card rounded-2xl p-4 border border-[#CBD5E1] shadow-sm bg-white">
-            <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">Average Placement CTC</div>
+            <div className="text-[10px] font-sans text-slate-500 uppercase tracking-wider">Average Placement CTC</div>
             <div className="text-xl sm:text-2xl font-metric font-extrabold text-slate-950 mt-1 tracking-tight">
               {college.avgPackage || '₹9,20,000/-'}
             </div>
-            <div className="text-[11px] text-slate-500 mt-0.5 font-mono">
+            <div className="text-[11px] text-slate-500 mt-0.5 font-sans">
               Across Batch 2024-26
             </div>
           </div>
 
           <div className="vintage-card rounded-2xl p-4 border border-[#CBD5E1] shadow-sm bg-white">
-            <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">Total Course Fee</div>
+            <div className="text-[10px] font-sans text-slate-500 uppercase tracking-wider">Total Course Fee</div>
             <div className="text-xl sm:text-2xl font-metric font-extrabold text-slate-950 mt-1 tracking-tight">
               {college.fee || '₹9,50,000/-'}
             </div>
-            <div className="text-[11px] text-slate-500 mt-0.5 font-mono">
+            <div className="text-[11px] text-slate-500 mt-0.5 font-sans">
               2-Year Flagship Tuition
             </div>
           </div>
@@ -253,7 +253,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
             
             {/* Section 1: Institutional Overview */}
             <div className="vintage-card rounded-2xl p-6 sm:p-7 border border-[#CBD5E1] shadow-sm bg-white space-y-4">
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
+              <div className="flex items-center gap-2 text-xs font-sans text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
                 <Building className="w-4 h-4 text-slate-900" />
                 <span>Institutional Overview & Accreditation</span>
               </div>
@@ -262,15 +262,15 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                 <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">Degree Awarded</div>
+                  <div className="text-[10px] font-sans text-slate-500 uppercase">Degree Awarded</div>
                   <div className="text-xs font-bold text-slate-900 mt-0.5">{college.programs || 'Post Graduate Diploma (PGDM)'}</div>
                 </div>
                 <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">Campus Metros</div>
+                  <div className="text-[10px] font-sans text-slate-500 uppercase">Campus Metros</div>
                   <div className="text-xs font-bold text-slate-900 mt-0.5">{college.location}, India</div>
                 </div>
                 <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                  <div className="text-[10px] font-mono text-slate-500 uppercase">Admission Mode</div>
+                  <div className="text-[10px] font-sans text-slate-500 uppercase">Admission Mode</div>
                   <div className="text-xs font-bold text-slate-900 mt-0.5">Merit & GD/PI Interview</div>
                 </div>
               </div>
@@ -278,7 +278,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
 
             {/* Section 2: Specializations Offered */}
             <div className="vintage-card rounded-2xl p-6 sm:p-7 border border-[#CBD5E1] shadow-sm bg-white space-y-4">
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
+              <div className="flex items-center gap-2 text-xs font-sans text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
                 <Layers className="w-4 h-4 text-slate-900" />
                 <span>Programs & Major Specializations</span>
               </div>
@@ -294,7 +294,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
 
             {/* Section 3: Cutoffs & Entrance Exam Criteria */}
             <div className="vintage-card rounded-2xl p-6 sm:p-7 border border-[#CBD5E1] shadow-sm bg-white space-y-4">
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
+              <div className="flex items-center gap-2 text-xs font-sans text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
                 <FileText className="w-4 h-4 text-slate-900" />
                 <span>Entrance Exam Cutoffs & Eligibility</span>
               </div>
@@ -302,7 +302,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
                 <p>
                   Candidates are evaluated based on a composite score comprising national management entrance exam percentiles, academic consistency (10th, 12th, Graduation), and performance in Group Discussion and Personal Interview (GD/PI).
                 </p>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 font-mono text-center">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 font-sans text-center">
                   <div className="p-2.5 rounded-xl bg-slate-100 border border-slate-200">
                     <span className="text-[10px] text-slate-500 block">CAT / XAT</span>
                     <strong className="text-slate-900 text-sm">65 - 85%ile</strong>
@@ -325,7 +325,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
 
             {/* Section 4: Top Placement Recruiters */}
             <div className="vintage-card rounded-2xl p-6 sm:p-7 border border-[#CBD5E1] shadow-sm bg-white space-y-4">
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
+              <div className="flex items-center gap-2 text-xs font-sans text-slate-500 font-bold uppercase tracking-wider border-b border-slate-200 pb-3">
                 <Award className="w-4 h-4 text-slate-900" />
                 <span>Top Placement Partners & Recruiters</span>
               </div>
@@ -346,7 +346,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
             <div className="vintage-card rounded-3xl p-6 border-2 border-slate-900 shadow-xl bg-white space-y-5">
               
               <div className="space-y-1">
-                <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-mono font-bold uppercase tracking-wider inline-block">
+                <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-sans font-bold uppercase tracking-wider inline-block">
                   DIRECT INSTITUTIONAL DESK
                 </span>
                 <h3 className="font-vintage text-xl font-bold text-slate-950">
@@ -374,7 +374,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-3.5">
                   <div>
-                    <label className="text-[11px] font-mono text-slate-600 font-bold uppercase block mb-1">
+                    <label className="text-[11px] font-sans text-slate-600 font-bold uppercase block mb-1">
                       Full Name *
                     </label>
                     <input
@@ -388,7 +388,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
                   </div>
 
                   <div>
-                    <label className="text-[11px] font-mono text-slate-600 font-bold uppercase block mb-1">
+                    <label className="text-[11px] font-sans text-slate-600 font-bold uppercase block mb-1">
                       WhatsApp / Phone *
                     </label>
                     <input
@@ -402,7 +402,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
                   </div>
 
                   <div>
-                    <label className="text-[11px] font-mono text-slate-600 font-bold uppercase block mb-1">
+                    <label className="text-[11px] font-sans text-slate-600 font-bold uppercase block mb-1">
                       Email Address *
                     </label>
                     <input
@@ -416,7 +416,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
                   </div>
 
                   <div>
-                    <label className="text-[11px] font-mono text-slate-600 font-bold uppercase block mb-1">
+                    <label className="text-[11px] font-sans text-slate-600 font-bold uppercase block mb-1">
                       Entrance Exam Score / %ile
                     </label>
                     <input
@@ -448,7 +448,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                   <span>Free Boardroom GD/PI Prep Included</span>
                 </div>
-                <div className="mt-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-[11px]">
+                <div className="mt-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-sans text-[11px]">
                   <div className="text-[10px] uppercase text-slate-500 font-bold mb-1 flex items-center gap-1">
                     <PhoneCall className="w-3 h-3 text-[#D49520]" />
                     <span>Direct Admission Helplines</span>

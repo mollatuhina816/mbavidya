@@ -24,7 +24,7 @@ export default function MagazineModal({ isOpen, onClose, issue, onOpenCounseling
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-[#CBD5E1] bg-white">
           <div className="flex items-center gap-2">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-slate-700 font-bold">
+            <span className="text-[11px] font-sans uppercase tracking-widest text-slate-700 font-bold">
               MANAGEMENT TIMES JOURNAL • {issue.edition}
             </span>
           </div>
@@ -49,7 +49,7 @@ export default function MagazineModal({ isOpen, onClose, issue, onOpenCounseling
             </div>
 
             <div className="space-y-3">
-              <span className="px-2.5 py-0.5 rounded text-[10px] font-mono uppercase font-bold bg-slate-900 text-white shadow-xs">
+              <span className="px-2.5 py-0.5 rounded text-[10px] font-sans uppercase font-bold bg-slate-900 text-white shadow-xs">
                 {issue.coverTag}
               </span>
 
@@ -61,7 +61,7 @@ export default function MagazineModal({ isOpen, onClose, issue, onOpenCounseling
                 {issue.description}
               </p>
 
-              <div className="text-[11px] font-mono text-slate-500 pt-1">
+              <div className="text-[11px] font-sans text-slate-500 pt-1">
                 <span>{issue.readTime}</span> • <span>{issue.downloads}</span>
               </div>
             </div>
@@ -69,7 +69,7 @@ export default function MagazineModal({ isOpen, onClose, issue, onOpenCounseling
 
           {/* Table of Contents */}
           <div className="p-4 rounded-xl bg-white border border-[#CBD5E1] space-y-2 shadow-xs">
-            <div className="text-[10px] font-mono uppercase text-slate-600 font-bold">Core Research Themes:</div>
+            <div className="text-[10px] font-sans uppercase text-slate-600 font-bold">Core Research Themes:</div>
             <ul className="space-y-1.5 text-xs text-slate-700">
               {issue.highlights.map((h, i) => (
                 <li key={i} className="flex items-start gap-2">
@@ -98,7 +98,7 @@ export default function MagazineModal({ isOpen, onClose, issue, onOpenCounseling
 
             <button
               onClick={onClose}
-              className="w-full sm:w-auto px-5 py-3 rounded-xl vintage-btn-secondary text-xs font-mono uppercase tracking-wider cursor-pointer"
+              className="w-full sm:w-auto px-5 py-3 rounded-xl vintage-btn-secondary text-xs font-sans uppercase tracking-wider cursor-pointer"
             >
               Close
             </button>

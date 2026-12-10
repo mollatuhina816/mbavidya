@@ -133,7 +133,7 @@ export default function FloatingShortsWidget() {
           </span>
 
           <div className="flex flex-col items-start text-left leading-tight min-w-0">
-            <span className="text-[9px] sm:text-[10px] font-mono uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#FDCE45] font-bold truncate max-w-full">
+            <span className="text-[9px] sm:text-[10px] font-sans uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#FDCE45] font-bold truncate max-w-full">
               @MBAVidya Shorts ({shorts.length})
             </span>
             <span className="text-[11px] sm:text-sm font-extrabold tracking-wide text-white mt-0.5 truncate max-w-full">
@@ -166,11 +166,11 @@ export default function FloatingShortsWidget() {
                     <h2 className="font-vintage text-sm sm:text-lg font-extrabold text-white leading-tight truncate">
                       MBA Vidya Official Shorts
                     </h2>
-                    <span className="px-2 py-0.5 rounded-full bg-[#FDCE45]/15 border border-[#FDCE45]/40 text-[#FDCE45] text-[10px] font-mono font-bold shrink-0">
+                    <span className="px-2 py-0.5 rounded-full bg-[#FDCE45]/15 border border-[#FDCE45]/40 text-[#FDCE45] text-[10px] font-sans font-bold shrink-0">
                       {activeIndex + 1} / {shorts.length}
                     </span>
                   </div>
-                  <p className="text-[10px] sm:text-[11px] font-mono text-slate-400 truncate">
+                  <p className="text-[10px] sm:text-[11px] font-sans text-slate-400 truncate">
                     Click Play to watch • Slide Up for Next Short
                   </p>
                 </div>
@@ -230,10 +230,10 @@ export default function FloatingShortsWidget() {
 
                       {/* Top Category Pill */}
                       <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between">
-                        <span className="px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold uppercase tracking-wider text-[#FDCE45]">
+                        <span className="px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-sans font-bold uppercase tracking-wider text-[#FDCE45]">
                           {currentShort.category || 'MBA Vidya Short'}
                         </span>
-                        <span className="px-2 py-0.5 rounded-md bg-red-600 text-white text-[10px] font-mono font-bold uppercase">
+                        <span className="px-2 py-0.5 rounded-md bg-red-600 text-white text-[10px] font-sans font-bold uppercase">
                           SHORTS
                         </span>
                       </div>
@@ -243,7 +243,7 @@ export default function FloatingShortsWidget() {
                         <div className="w-20 h-20 rounded-full bg-red-600 group-hover:bg-red-500 text-white flex items-center justify-center shadow-[0_0_40px_rgba(220,38,38,0.65)] group-hover:scale-110 transition-all duration-300 border-4 border-white/90">
                           <Play className="w-9 h-9 fill-white ml-1" />
                         </div>
-                        <span className="px-3 py-1 rounded-full bg-black/75 backdrop-blur-md text-[11px] font-mono font-bold text-white border border-white/20">
+                        <span className="px-3 py-1 rounded-full bg-black/75 backdrop-blur-md text-[11px] font-sans font-bold text-white border border-white/20">
                           Tap Play to Watch
                         </span>
                       </div>
@@ -253,7 +253,7 @@ export default function FloatingShortsWidget() {
                         <h3 className="text-sm font-bold text-white leading-snug line-clamp-3">
                           {currentShort.title}
                         </h3>
-                        <div className="flex items-center justify-between text-[10px] font-mono text-slate-300 pt-1 border-t border-white/15">
+                        <div className="flex items-center justify-between text-[10px] font-sans text-slate-300 pt-1 border-t border-white/15">
                           <span>@MBAVidya</span>
                           <span className="text-[#FDCE45] font-bold flex items-center gap-1">
                             Slide Up for Next ↑
@@ -276,7 +276,7 @@ export default function FloatingShortsWidget() {
                     <ChevronUp className="w-4 h-4 sm:w-5 sm:h-5" />
                   </button>
 
-                  <div className="px-1.5 sm:px-2 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-[10px] font-mono font-bold text-[#FDCE45] text-center">
+                  <div className="px-1.5 sm:px-2 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-[10px] font-sans font-bold text-[#FDCE45] text-center">
                     {activeIndex + 1}/{shorts.length}
                   </div>
 
@@ -290,7 +290,7 @@ export default function FloatingShortsWidget() {
                     <ChevronDown className="w-4 h-4 sm:w-5 sm:h-5 stroke-[2.5]" />
                   </button>
 
-                  <span className="text-[8.5px] sm:text-[9px] font-mono uppercase tracking-wider text-slate-400 text-center max-w-[48px] sm:max-w-[56px] leading-tight">
+                  <span className="text-[8.5px] sm:text-[9px] font-sans uppercase tracking-wider text-slate-400 text-center max-w-[48px] sm:max-w-[56px] leading-tight">
                     Slide Up
                   </span>
                 </div>
@@ -299,11 +299,11 @@ export default function FloatingShortsWidget() {
               {/* RIGHT PANEL: ALL MBA VIDYA SHORTS LIST */}
               <div className="lg:col-span-5 border-t lg:border-t-0 lg:border-l border-slate-800 bg-[#0D1320] flex flex-col max-h-[300px] lg:max-h-[620px]">
                 <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
-                  <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#FDCE45] flex items-center gap-1.5">
+                  <span className="text-xs font-sans font-bold uppercase tracking-wider text-[#FDCE45] flex items-center gap-1.5">
                     <Sparkles className="w-3.5 h-3.5" />
                     All MBA Vidya Shorts ({shorts.length})
                   </span>
-                  <span className="text-[10px] font-mono text-slate-400">Select to preview</span>
+                  <span className="text-[10px] font-sans text-slate-400">Select to preview</span>
                 </div>
 
                 <div className="flex-1 overflow-y-auto p-3 space-y-2">
@@ -332,10 +332,10 @@ export default function FloatingShortsWidget() {
                         </div>
                         <div className="min-w-0 flex-1 space-y-1">
                           <div className="flex items-center gap-1.5">
-                            <span className="text-[10px] font-mono font-bold text-[#FDCE45]">
+                            <span className="text-[10px] font-sans font-bold text-[#FDCE45]">
                               #{idx + 1}
                             </span>
-                            <span className="text-[10px] font-mono text-slate-400 truncate">
+                            <span className="text-[10px] font-sans text-slate-400 truncate">
                               {s.category || 'MBA Vidya'}
                             </span>
                           </div>
@@ -352,7 +352,7 @@ export default function FloatingShortsWidget() {
 
             {/* Modal Footer: "Explore More Videos" linking to https://www.youtube.com/@MBAVidya */}
             <div className="px-5 py-4 bg-slate-950 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-300">
+              <div className="flex items-center gap-2 text-xs font-sans text-slate-300">
                 <YoutubeIcon className="w-4 h-4 text-red-500 shrink-0" />
                 <span>Subscribe to <strong className="text-white">@MBAVidya</strong> for B-School reviews, CAT & GD/PI guides</span>
               </div>
