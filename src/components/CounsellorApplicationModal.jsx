@@ -401,7 +401,7 @@ export function CounsellorApplicationForm({
       {/* Centered Title */}
       <div className="text-center mb-4">
         <h2 className="text-xl sm:text-2xl font-extrabold text-[#0B1F22] tracking-tight leading-tight">
-          Admissions Open {settings?.admissionCycle || '2026–27'}
+          Admissions Open 2027-2028
         </h2>
         <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
           Fill the details below to register

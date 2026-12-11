@@ -127,7 +127,7 @@ export default function Hero({
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#D49520]"></span>
             </span>
             <span className="font-bold text-slate-950 tracking-wider uppercase text-[11px] flex items-center gap-1.5">
-              <span>ADMISSION CYCLE 2026-2027 ACTIVE</span>
+              <span>ADMISSION CYCLE 2027-28 ACTIVE</span>
               <span className="w-1.5 h-1.5 rounded-full bg-[#FDCE45] hidden sm:inline-block"></span>
             </span>
             <span className="hidden sm:inline text-slate-400">•</span>

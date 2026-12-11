@@ -243,7 +243,7 @@ function CollegesDirectorySubpage({ onSelectCollege, onOpenCounseling, onOpenVid
             </div>
             <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-center shadow-xs">
               <div className="font-vintage text-2xl font-bold text-[#8A570A]">BATCH</div>
-              <div className="text-[10px] font-sans text-slate-500 uppercase font-semibold">2026-27 Active</div>
+              <div className="text-[10px] font-sans text-slate-500 uppercase font-semibold">2027-28 Active</div>
             </div>
           </div>
         </div>

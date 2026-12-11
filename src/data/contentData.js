@@ -150,7 +150,7 @@ export const ourPrideSuccess = [
     specialization: "Marketing Technology Management",
     role: "Marketing Technology Management",
     placedCompany: "IEM Kolkata",
-    packageCTC: "Admitted • 2026-27",
+    packageCTC: "Admitted • 2027-28",
     batch: "2026-2027",
     photo: "/assets/pride/rahul_kundu.jpeg",
     quote: "MBA Vidya provided pinpoint guidance for my IEM admission, from profile evaluation and GD prep to cracking the final interview rounds seamlessly!"

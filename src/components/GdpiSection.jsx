@@ -245,7 +245,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
                     FEATURED GD/PI MASTERCLASS
                   </span>
                   <span className="text-[10px] font-sans text-emerald-800 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
-                    Trending 2026-27
+                    Trending 2027-28
                   </span>
                 </div>
 
@@ -480,7 +480,7 @@ export default function GdpiSection({ onOpenCounseling, onNavigateSubpage }) {
             <div>
               <span className="text-[11px] font-sans uppercase tracking-wider text-slate-600 font-bold flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-[#FDCE45] animate-pulse"></span>
-                ACTIVE BATCH TIMETABLE • 2026-27
+                ACTIVE BATCH TIMETABLE • 2027-28
               </span>
               <h3 className="font-vintage text-xl font-bold text-slate-950 mt-1">
                 Upcoming GD/PI Cohorts

@@ -50,7 +50,7 @@ export default function VideoModal({ isOpen, onClose, videoUrl, title }) {
         {/* Bottom Banner */}
         <div className="px-5 py-2.5 bg-white flex items-center justify-between text-[11px] font-sans text-slate-600 border-t border-[#CBD5E1]">
           <span>AUTHENTIC CAMPUS MEDIA</span>
-          <span className="text-slate-900 font-bold">ADMISSIONS 2026-27</span>
+          <span className="text-slate-900 font-bold">ADMISSIONS 2027-28</span>
         </div>
       </div>
     </div>

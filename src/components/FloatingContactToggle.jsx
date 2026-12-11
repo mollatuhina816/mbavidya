@@ -37,13 +37,13 @@ export default function FloatingContactToggle() {
       : (primaryTelHref || 'tel:+919051772900');
 
   const whatsappHref = isIemRoute
-    ? `https://wa.me/${iemWhatsapp}?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20IEM%20Kolkata%20MBA%202026-27%20admission.`
+    ? `https://wa.me/${iemWhatsapp}?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20IEM%20Kolkata%20MBA%202027-28%20admission.`
     : isBibsRoute
-      ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20BIBS%20Kolkata%20MBA%202026-27%20admission.`
+      ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20BIBS%20Kolkata%20MBA%202027-28%20admission.`
       : isEiilmRoute
-        ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20EIILM%20Kolkata%20MBA%202026-27%20admission.`
+        ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Desk,%20I%20want%20details%20for%20EIILM%20Kolkata%20MBA%202027-28%20admission.`
         : isCounsellorRoute
-          ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Global%20Desk,%20I%20need%20counselling%20for%20MBA%20Abroad%202026-27%20admissions.`
+          ? `https://wa.me/916292252486?text=Hello%20MBA%20Vidya%20Global%20Desk,%20I%20need%20counselling%20for%20MBA%20Abroad%202027-28%20admissions.`
           : `https://wa.me/${whatsappClean || '919051772900'}?text=Hello%20MBA%20Vidya%20Desk,%20I%20need%20academic%20guidance%20for%20Indian%20B-School%20admissions.`;
 
   return (

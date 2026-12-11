@@ -15,7 +15,7 @@ const DEFAULT_SETTINGS = {
   secondaryPhone: '+91 90517 73700',
   whatsappNumber: '919051772900',
   email: 'admissions@mbavidya.in',
-  admissionCycle: '2026-27',
+  admissionCycle: '2027-28',
   shortsVideoId: 'Jsqv4uUrnM4',
   razorpayPaymentUrl: 'https://rzp.io/rzp/CW9aPTqM',
   counsellingFeeAmount: '1000',

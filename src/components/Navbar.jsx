@@ -39,7 +39,7 @@ export default function Navbar({ onOpenCounseling, onNavigateSubpage }) {
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 text-slate-700">
           <div className="hidden md:flex items-center gap-2 text-[11px] font-sans">
             <span className="w-2 h-2 rounded-full bg-[#FDCE45] shadow-[0_0_8px_#FDCE45] animate-pulse"></span>
-            <span className="text-slate-900 uppercase tracking-wider font-bold">ADMISSIONS 2026-27</span>
+            <span className="text-slate-900 uppercase tracking-wider font-bold">ADMISSIONS 2027-28</span>
             <span className="text-slate-400">•</span>
             <span className="text-slate-700">
               Subsidized Indian B-School Applications & <strong className="text-slate-950 font-semibold">Free GD/PI Cohorts</strong>

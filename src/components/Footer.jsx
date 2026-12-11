@@ -94,7 +94,7 @@ export default function Footer({ onOpenCounseling, onSelectCity, onNavigateSubpa
           <div className="lg:col-span-4 space-y-4">
             <div className="p-5 rounded-2xl vintage-card border border-[#CBD5E1] space-y-3 shadow-sm">
               <span className="text-[10px] font-sans uppercase tracking-widest text-slate-600 font-bold block">
-                ADMISSIONS 2026-27
+                ADMISSIONS 2027-28
               </span>
               <h5 className="font-vintage text-base font-bold text-slate-950">Need Personal College Shortlisting?</h5>
               <p className="text-xs text-slate-600">
@@ -137,9 +137,9 @@ export default function Footer({ onOpenCounseling, onSelectCity, onNavigateSubpa
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link to="/colleges" className="hover:text-black transition-colors">DIRECTORY</Link>
-            <Link to="/iem" className="hover:text-black transition-colors font-bold text-slate-900">IEM 2026-27</Link>
-            <Link to="/bibs" className="hover:text-black transition-colors font-bold text-slate-900">BIBS 2026-27</Link>
-            <Link to="/eiilm" className="hover:text-black transition-colors font-bold text-slate-900">EIILM 2026-27</Link>
+            <Link to="/iem" className="hover:text-black transition-colors font-bold text-slate-900">IEM 2027-28</Link>
+            <Link to="/bibs" className="hover:text-black transition-colors font-bold text-slate-900">BIBS 2027-28</Link>
+            <Link to="/eiilm" className="hover:text-black transition-colors font-bold text-slate-900">EIILM 2027-28</Link>
             <Link to="/counsellor-application" className="hover:text-black transition-colors font-bold text-[#0F766E]">ABROAD COUNSELLING</Link>
             <a href="#gdpi-classes" className="hover:text-black transition-colors">GD/PI</a>
             <a href="#management-times" className="hover:text-black transition-colors">E-MAGAZINE</a>

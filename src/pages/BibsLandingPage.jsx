@@ -76,7 +76,7 @@ const PROGRAM_DETAILS = [
   },
   {
     title: 'Admissions Now Open',
-    items: ['Fill out the form to receive the 2026-27 brochure and program overview.']
+    items: ['Fill out the form to receive the 2027-28 brochure and program overview.']
   },
   {
     title: 'Application Window',
@@ -275,7 +275,7 @@ const STUDENT_SPEAK_SLIDES = [
 
 const BIBS_FAQS = [
   {
-    q: 'What is the eligibility for the BIBS MBA 2026-27 program?',
+    q: 'What is the eligibility for the BIBS MBA 2027-28 program?',
     a: 'Graduates from a recognized university in any discipline are eligible. Final-year undergraduate students may also apply.'
   },
   {
@@ -287,7 +287,7 @@ const BIBS_FAQS = [
     a: 'Yes — BIBS provides structured career services, mock interviews, corporate mentorship, live projects, internships, and connects with 500+ recruiters.'
   },
   {
-    q: 'How does MBA Vidya assist with BIBS Admissions 2026-27?',
+    q: 'How does MBA Vidya assist with BIBS Admissions 2027-28?',
     a: 'As an Official Admission Partner, MBA Vidya offers free 1-on-1 counselling, brochure access, entrance test & interview guidance, and fast-track application support.'
   }
 ];
@@ -295,7 +295,7 @@ const BIBS_FAQS = [
 export default function BibsLandingPage() {
   const navigate = useNavigate();
   const { settings, submitLead } = useSiteData();
-  const admissionSession = settings?.admissionCycle || '2026-27';
+  const admissionSession = settings?.admissionCycle || '2027-28';
 
   const [corpIdx, setCorpIdx] = useState(0);
   const [corpHovered, setCorpHovered] = useState(false);

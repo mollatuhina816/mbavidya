@@ -123,7 +123,7 @@ export default function CollegeDetailPage({ college, onBack, onOpenCounseling, o
             </div>
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
-              <span>VERIFIED ADMISSION ADVISORY • 2026-27 CYCLE</span>
+              <span>VERIFIED ADMISSION ADVISORY • 2027-28 CYCLE</span>
             </div>
           </div>
         </div>

@@ -88,14 +88,14 @@ export default function ThankYouPage() {
               Your application for{' '}
               <strong className="text-emerald-400">
                 {source === 'iem'
-                  ? `IEM Kolkata MBA (${settings.admissionCycle || '2026-27'})`
+                  ? `IEM Kolkata MBA (${settings.admissionCycle || '2027-28'})`
                   : source === 'bibs'
-                    ? `BIBS Kolkata MBA (${settings.admissionCycle || '2026-27'})`
+                    ? `BIBS Kolkata MBA (${settings.admissionCycle || '2027-28'})`
                     : source === 'eiilm'
-                      ? `EIILM Kolkata MBA (${settings.admissionCycle || '2026-27'})`
+                      ? `EIILM Kolkata MBA (${settings.admissionCycle || '2027-28'})`
                       : source === 'counsellor-application'
-                        ? `Global MBA Counselling${chosenCountry ? ` — ${chosenCountry}` : ''} (${settings.admissionCycle || '2026-27'})`
-                        : `MBA Vidya Admissions ${settings.admissionCycle || '2026-27'}`}
+                        ? `Global MBA Counselling${chosenCountry ? ` — ${chosenCountry}` : ''} (${settings.admissionCycle || '2027-28'})`
+                        : `MBA Vidya Admissions ${settings.admissionCycle || '2027-28'}`}
               </strong>{' '}
               has been submitted successfully. Our admissions team will reach out to you shortly.
             </p>

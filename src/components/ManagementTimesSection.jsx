@@ -28,7 +28,7 @@ export default function ManagementTimesSection({ onNavigateSubpage }) {
         'CAT, NMAT, XAT, SNAP, MHT CET, MAT, GMAT Roadmaps',
         'Top Alumni Stories: Indra Nooyi, Gopal Vittal, Harsh Mariwala, Raghuram Rajan',
         'Why MBA is Still Demanding — Higher Earning & Leadership Potential',
-        'Complete MBA Entrance Exams 2026-27 Schedule Calendar',
+        'Complete MBA Entrance Exams 2027-28 Schedule Calendar',
         'Our Pride: Student Success & Institutional Mentorship'
       ]
     },

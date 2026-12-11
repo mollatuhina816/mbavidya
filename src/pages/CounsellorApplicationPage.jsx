@@ -104,7 +104,7 @@ export default function CounsellorApplicationPage() {
   useEffect(() => {
     const prevTitle = document.title;
     const seoTitle =
-      'Global MBA Counsellor Application 2026–27 | Study MBA Abroad in 11 Countries — MBA Vidya';
+      'Global MBA Counsellor Application 2027-2028 | Study MBA Abroad in 11 Countries — MBA Vidya';
     const seoDesc =
       'Choose your ideal MBA Abroad destination across USA, UK, Canada, Australia, Singapore, UAE/Dubai, Italy, Germany, Spain, France & Netherlands. Apply for free 1-on-1 global MBA counselling with MBA Vidya.';
 

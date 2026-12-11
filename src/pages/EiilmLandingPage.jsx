@@ -238,7 +238,7 @@ const STUDENT_STORIES_SLIDES = [
 
 const EIILM_FAQS = [
   {
-    q: 'What are the eligibility criteria for EIILM MBA 2026-27?',
+    q: 'What are the eligibility criteria for EIILM MBA 2027-28?',
     a: "Candidates must hold a bachelor's degree from a recognized university with minimum 50% marks. Valid CAT/MAT/XAT/CMAT/ATMA scores or equivalent entrance aptitude assessments are accepted."
   },
   {
@@ -258,7 +258,7 @@ const EIILM_FAQS = [
 export default function EiilmLandingPage() {
   const navigate = useNavigate();
   const { settings, submitLead } = useSiteData();
-  const admissionSession = settings?.admissionCycle || '2026-27';
+  const admissionSession = settings?.admissionCycle || '2027-28';
 
   const [industryIdx, setIndustryIdx] = useState(0);
   const [industryHovered, setIndustryHovered] = useState(false);

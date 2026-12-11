@@ -1,8 +1,8 @@
-// Dynamic seed data for www.mbavidya.app/iem (Session updated to 2026-27)
+// Dynamic seed data for www.mbavidya.app/iem (Session updated to 2027-28)
 export const defaultIemData = {
-  session: "2026-27",
+  session: "2027-28",
   hero: {
-    badgeText: "MBA Admissions • Batch 2026-27",
+    badgeText: "MBA Admissions • Batch 2027-28",
     logoUrl: "/assets/iem/logo.png",
     bgImage: "/assets/iem/formimage.jpg",
     headlinePrefix: "Shape Your Future with an",
@@ -15,13 +15,13 @@ export const defaultIemData = {
       "Industry-integrated curriculum with live projects",
       "Global exposure through international partnerships"
     ],
-    brochureBtnText: "Download Brochure 2026-27",
+    brochureBtnText: "Download Brochure 2027-28",
     counselingBtnText: "Schedule Counseling",
     counselingPhone: "+91 6292 252 486",
     whatsappNumber: "916292252486",
-    formTitle: "Apply for MBA 2026-27",
+    formTitle: "Apply for MBA 2027-28",
     formSubtitle: "Limited seats available",
-    modalTitle: "Apply For MBA 2026-27",
+    modalTitle: "Apply For MBA 2027-28",
     modalSubtitle: "Fill out the form to get instant access",
     counters: [
       { target: 1800, label: "Highest Package (₹ K)", colorClass: "text-violet-400" },
@@ -293,7 +293,7 @@ export const defaultIemData = {
   ],
   faqs: [
     {
-      q: "What are the eligibility criteria for IEM MBA (2026-27)?",
+      q: "What are the eligibility criteria for IEM MBA (2027-28)?",
       a: "Bachelor's degree with minimum 50% marks from a recognized university. Valid CAT/XAT/MAT/GMAT score required. Final year students can also apply with provisional certificates."
     },
     {
@@ -309,9 +309,9 @@ export const defaultIemData = {
       a: "Yes, we have partnerships with universities in USA, UK, Singapore, and Australia. Students can participate in exchange programs, international internships, and global immersion programs for enhanced international exposure."
     },
     {
-      q: "What is the fee structure for IEM MBA 2026-27?",
+      q: "What is the fee structure for IEM MBA 2027-28?",
       a: "The fee structure is competitive and varies by specialization. We offer various scholarship programs for meritorious students, financial assistance, and flexible payment options. Please contact our admissions team at +91 6292 252 486 for detailed fee information."
     }
   ],
-  footerText: "© 2026 Institute of Engineering & Management, Kolkata • Admissions 2026-27 • Powered by MBA Vidya."
+  footerText: "© 2026 Institute of Engineering & Management, Kolkata • Admissions 2027-28 • Powered by MBA Vidya."
 };

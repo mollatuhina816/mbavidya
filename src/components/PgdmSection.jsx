@@ -146,7 +146,7 @@ export default function PgdmSection({ onOpenCounseling, onNavigateSubpage }) {
                     {current.tagline}
                   </span>
                   <span className="text-[10px] font-sans text-emerald-800 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
-                    Admissions 2026-27
+                    Admissions 2027-28
                   </span>
                 </div>
 

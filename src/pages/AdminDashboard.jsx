@@ -610,7 +610,7 @@ export default function AdminDashboard() {
                   IEM Landing Page Manager (`/iem`)
                 </h2>
                 <p className="text-xs text-slate-500">
-                  Dynamically update session year (2026-27), hero banner, buttons, and footer for www.mbavidya.app/iem
+                  Dynamically update session year (2027-28), hero banner, buttons, and footer for www.mbavidya.app/iem
                 </p>
               </div>
               <button

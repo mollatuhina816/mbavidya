@@ -80,7 +80,7 @@ export default function IemLandingPage() {
   // Dynamic page title
   useEffect(() => {
     const prev = document.title;
-    document.title = `IEM — Institute of Engineering & Management | MBA Admissions ${page.session || '2026-27'}`;
+    document.title = `IEM — Institute of Engineering & Management | MBA Admissions ${page.session || '2027-28'}`;
     window.scrollTo(0, 0);
     return () => {
       document.title = prev;
@@ -142,7 +142,7 @@ export default function IemLandingPage() {
         phone: values.phoneNumber,
         location: values.currentLocation,
         specialization: values.specialization,
-        program: `IEM MBA (${page.session || '2026-27'})`,
+        program: `IEM MBA (${page.session || '2027-28'})`,
         collegeInterest: 'IEM (Institute of Engineering & Management), Kolkata',
         sourcePage: '/iem',
         sourceForm: formType === 'modal' ? 'iemModalLeadForm' : 'iemHeroLeadForm'
@@ -166,7 +166,7 @@ export default function IemLandingPage() {
   const iemWhatsappDigits = String(page.hero?.whatsappNumber || '916292252486').replace(/[^0-9]/g, '');
 
   const whatsappUrl = `https://wa.me/${iemWhatsappDigits}?text=${encodeURIComponent(
-    `Hello MBA Vidya, I want to take MBA Admission at IEM Kolkata for Batch ${page.session || '2026-27'}.`
+    `Hello MBA Vidya, I want to take MBA Admission at IEM Kolkata for Batch ${page.session || '2027-28'}.`
   )}`;
 
   const recruiters = page.recruiters || [];
@@ -186,7 +186,7 @@ export default function IemLandingPage() {
             <span>MBA Vidya • Official Admission Partner</span>
           </Link>
           <div className="flex flex-wrap items-center gap-3 font-sans text-[11px]">
-            <span className="text-emerald-400 font-bold">ADMISSIONS {page.session || '2026-27'}</span>
+            <span className="text-emerald-400 font-bold">ADMISSIONS {page.session || '2027-28'}</span>
             <span className="text-slate-600">|</span>
             <a href={iemTelHref} className="text-white hover:text-emerald-400 font-bold transition-colors">
               {iemPhoneDisplay}
@@ -240,7 +240,7 @@ export default function IemLandingPage() {
                     Official Admission Partner
                   </span>
                   <span className="text-xs sm:text-sm text-blue-900 tracking-wide font-bold mt-0.5">
-                    {page.hero?.badgeText || 'MBA Admissions • Batch 2026-27'}
+                    {page.hero?.badgeText || 'MBA Admissions • Batch 2027-28'}
                   </span>
                 </div>
               </div>
@@ -273,7 +273,7 @@ export default function IemLandingPage() {
                   onClick={() => setModalOpen(true)}
                   className="btn-pulse px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl bg-emerald-500 text-white font-bold iem-shadow-glow hover:bg-emerald-600 hover:scale-105 transition-all duration-300 cursor-pointer text-center"
                 >
-                  {page.hero?.brochureBtnText || 'Download Brochure 2026-27'}
+                  {page.hero?.brochureBtnText || 'Download Brochure 2027-28'}
                 </button>
                 <a
                   href={iemTelHref}
@@ -301,7 +301,7 @@ export default function IemLandingPage() {
               <div className="glass-card rounded-3xl p-5 sm:p-8 iem-shadow-glass">
                 <div className="bg-gradient-to-r from-blue-600 to-violet-600 rounded-2xl -mt-9 sm:-mt-12 mb-6 sm:mb-8 px-5 sm:px-8 py-5 sm:py-6 shadow-2xl">
                   <h3 className="text-xl sm:text-2xl font-bold text-white">
-                    {page.hero?.formTitle || 'Apply for MBA 2026-27'}
+                    {page.hero?.formTitle || 'Apply for MBA 2027-28'}
                   </h3>
                   <p className="text-white/90 text-xs sm:text-sm mt-1">
                     {page.hero?.formSubtitle || 'Limited seats available'}
@@ -368,7 +368,7 @@ export default function IemLandingPage() {
                   </button>
                 </form>
                 <p className="text-xs text-white/70 mt-6 text-center">
-                  By submitting, you agree to receive information about IEM MBA {page.session || '2026-27'} programs.
+                  By submitting, you agree to receive information about IEM MBA {page.session || '2027-28'} programs.
                 </p>
               </div>
             </div>
@@ -498,7 +498,7 @@ export default function IemLandingPage() {
             MBA Program Structure
           </h2>
           <p className="text-center text-gray-600 mt-4 max-w-3xl mx-auto text-lg">
-            Comprehensive 2-year MBA program designed to create future business leaders ({page.session || '2026-27'})
+            Comprehensive 2-year MBA program designed to create future business leaders ({page.session || '2027-28'})
           </p>
 
           <div className="mt-16 grid md:grid-cols-3 gap-12">
@@ -739,7 +739,7 @@ export default function IemLandingPage() {
               href="#hero"
               className="btn-pulse inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-emerald-500 text-white font-bold hover:bg-emerald-600 transition-all duration-300"
             >
-              🎯 Apply Now for MBA {page.session || '2026-27'}
+              🎯 Apply Now for MBA {page.session || '2027-28'}
             </a>
           </div>
         </div>
@@ -874,7 +874,7 @@ export default function IemLandingPage() {
             Frequently Asked Questions
           </h2>
           <p className="text-white/80 text-center mb-16 text-lg">
-            Get answers to common queries about IEM MBA {page.session || '2026-27'} programs
+            Get answers to common queries about IEM MBA {page.session || '2027-28'} programs
           </p>
 
           <div className="max-w-4xl mx-auto space-y-6">
@@ -904,7 +904,7 @@ export default function IemLandingPage() {
           <div className="pt-8 border-t border-white/20 flex flex-col md:flex-row items-center justify-between gap-6">
             <p className="text-white/60 text-sm text-center md:text-left">
               {page.footerText ||
-                '© 2026 Institute of Engineering & Management, Kolkata • Admissions 2026-27 • Powered by MBA Vidya.'}
+                '© 2026 Institute of Engineering & Management, Kolkata • Admissions 2027-28 • Powered by MBA Vidya.'}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-6 text-sm">
               <Link to="/" className="text-white/70 hover:text-white transition-colors">
@@ -944,7 +944,7 @@ export default function IemLandingPage() {
 
             <div className="bg-gradient-to-r from-blue-600 to-violet-600 rounded-2xl -mt-12 mb-8 px-8 py-6 shadow-2xl">
               <h3 className="text-2xl font-bold text-white">
-                {page.hero?.modalTitle || 'Apply For MBA 2026-27'}
+                {page.hero?.modalTitle || 'Apply For MBA 2027-28'}
               </h3>
               <p className="text-white/90 text-sm mt-1">
                 {page.hero?.modalSubtitle || 'Fill out the form to get instant access'}
@@ -1005,7 +1005,7 @@ export default function IemLandingPage() {
               </button>
             </form>
             <p className="text-xs text-white/70 mt-6 text-center">
-              By submitting, you agree to receive information about IEM MBA {page.session || '2026-27'} programs.
+              By submitting, you agree to receive information about IEM MBA {page.session || '2027-28'} programs.
             </p>
           </div>
         </div>

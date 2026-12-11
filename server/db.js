@@ -60,7 +60,7 @@ const DEFAULT_SETTINGS = {
   secondaryPhone: '+91 90517 73700',
   whatsappNumber: '919051772900',
   email: 'admissions@mbavidya.in',
-  admissionCycle: '2026-27',
+  admissionCycle: '2027-28',
   shortsVideoId: 'Jsqv4uUrnM4',
   razorpayPaymentUrl: 'https://rzp.io/rzp/CW9aPTqM',
   counsellingFeeAmount: '1000',
@@ -310,7 +310,7 @@ function seedIfEmpty() {
     });
   }
 
-  // 8. Seed IEM Landing Page (Session 2026-27)
+  // 8. Seed IEM Landing Page (Session 2027-28)
   const iemRow = db.prepare('SELECT id FROM iem_page WHERE id = 1').get();
   if (!iemRow) {
     db.prepare('INSERT INTO iem_page (id, dataJson) VALUES (1, ?)').run(JSON.stringify(defaultIemData));
